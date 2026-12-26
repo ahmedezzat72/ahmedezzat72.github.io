@@ -568,6 +568,201 @@ body.entered .hero .pic{animation:up 1s .25s cubic-bezier(.2,.8,.2,1) both}
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
   .bar-row i{width:var(--v)!important}
+  .mq div{flex-wrap:wrap;width:auto;row-gap:4px}
+  .mq span{white-space:normal}
+}
+/* ===== responsive hardening: phone / tablet / iPad / laptop / desktop ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+header,.mq{width:100%;max-width:100%}
+.w{padding-inline:max(20px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))}
+header{top:0;padding-top:env(safe-area-inset-top,0px)}
+#sp{top:env(safe-area-inset-top,0px)}
+img{display:block;height:auto}
+table{max-width:100%}
+p,li,h1,h2,h3,h4,summary,.lead,.desc,.tie{overflow-wrap:break-word}
+:where(.hero,.about,.grid3,.samples,.ba,.exgrid,.sysgrid,.tl,.skills,.steps,.plats,.gh-grid,.stats,.facts,.kpis)>*{min-width:0}
+.intro,.pic,.sample>*,.fact,.step,.plat,.gh-head>*,.syscta p,.jhead>*{min-width:0}
+a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+input,select,textarea{font-size:max(16px,1em)}
+/* comfortable touch targets (>=44px) */
+.logo{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.nav nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+.lang{min-height:44px;padding-inline:20px}
+.btn{min-height:48px;justify-content:center;text-align:center}
+.heroplats a{min-height:44px}
+.jctl button{min-height:44px;padding-inline:22px}
+#zoomBtn{min-height:46px}
+#zoomClose{min-height:44px}
+.tabs button{min-height:44px}
+.xltabs.tabs button{min-height:46px}
+.faq summary{min-height:44px}
+.mail{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-inline:auto}
+#fab{min-width:52px;min-height:52px;justify-content:center}
+[dir="ltr"] #fab{right:max(16px,calc(env(safe-area-inset-right,0px) + 8px))}
+[dir="rtl"] #fab{left:max(16px,calc(env(safe-area-inset-left,0px) + 8px))}
+footer{padding-bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+/* loader + full-screen: dynamic viewport height and safe areas (iOS Safari) */
+#load{height:100vh;height:100dvh;padding:max(24px,env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-right,0px)) max(24px,env(safe-area-inset-bottom,0px)) max(24px,env(safe-area-inset-left,0px))}
+#load>div{max-width:100%}
+#enter{max-width:100%;padding-inline:clamp(38px,14vw,64px)}
+#zoom{height:100vh;height:100dvh;padding:max(clamp(10px,2.5vw,26px),env(safe-area-inset-top,0px)) max(clamp(10px,2.5vw,26px),env(safe-area-inset-right,0px)) max(clamp(10px,2.5vw,26px),env(safe-area-inset-bottom,0px)) max(clamp(10px,2.5vw,26px),env(safe-area-inset-left,0px))}
+.zoomcard{height:min(96vh,980px);height:min(96dvh,980px);max-height:100%}
+/* no clipped text inside the Excel screen or example sheets */
+.xltitle{flex-wrap:wrap}
+.xltitle b{flex:1 1 auto;min-width:0;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+.xlformula code{min-width:0;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+.kpi small{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.35}
+.kpi b{white-space:normal;overflow-wrap:anywhere}
+.exbar{flex-wrap:wrap}
+.exbar b{min-width:0;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+.plat b{overflow-wrap:anywhere}
+.tags span{max-width:100%;overflow-wrap:anywhere}
+.jhead{flex-wrap:wrap}
+.card h3{padding-inline-end:54px}
+.cta{padding:clamp(34px,6vw,64px) clamp(20px,5vw,64px)}
+/* sheet tabs: always fully visible, never a sideways-scrolling strip */
+.xltabs{flex-wrap:wrap;overflow:visible}
+.xltabs .plus{align-self:center}
+@media(max-width:1120px){
+  .nav nav a{padding-inline:7px;font-size:13.5px}
+  section{scroll-margin-top:104px}
+}
+@media(max-width:960px){
+  .grid3,.exgrid{grid-template-columns:1fr 1fr}
+  .grid3 .card:last-child,.exgrid .ex:last-child{grid-column:1/-1}
+}
+@media(max-width:900px){
+  .xltabs.tabs button{flex:1 1 15%;min-width:0;padding-inline:8px;white-space:normal;overflow-wrap:anywhere;line-height:1.3;text-align:center}
+}
+@media(max-width:860px){
+  .nav nav{display:none}
+  .lang{margin-inline-start:auto}
+  section{scroll-margin-top:88px}
+  .hero{grid-template-columns:1fr;padding-top:40px;gap:18px}
+  .pic{margin-top:8px}
+  .frame{width:min(72vw,310px)}
+  .sig{font-size:12px}
+}
+@media(max-width:700px){
+  .skills,.tl,.samples{grid-template-columns:1fr}
+  .role-card:first-child{grid-column:auto}
+  .grid3,.exgrid,.ba{grid-template-columns:1fr}
+  .grid3 .card:last-child,.exgrid .ex:last-child{grid-column:auto}
+}
+@media(max-width:640px){
+  section{padding-block:52px}
+  .acts .btn{flex:1 1 210px}
+  .hp-label{flex:1 1 100%}
+  .avail{font-size:12.5px;padding-inline:12px;text-align:center}
+  .journal{padding:20px 18px}
+  .page{margin-inline:12px;padding:22px 18px}
+  [dir="ltr"] .page{margin-inline:12px}
+  .jhead{padding-inline-start:12px}
+  .jctl{margin-inline:12px}
+  [dir="ltr"] .jctl{margin-inline:12px}
+  .card{padding:26px 22px}
+  .sys,.skill{padding:22px 20px}
+  .plat{padding:20px 8px 16px}
+  .plats{gap:10px}
+  .ex{padding:20px 16px}
+  .ex table{font-size:12.5px}
+  .ex th,.ex td{padding:7px 4px}
+  .ex th{white-space:normal;overflow-wrap:anywhere}
+  .ex td:first-child{overflow-wrap:anywhere}
+  .wdots{display:none}
+  .zoomhead{gap:8px}
+  #zoomClose{flex:none}
+}
+@media(max-width:560px){
+  .w{padding-inline:max(16px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))}
+  section{padding-block:46px;scroll-margin-top:84px}
+  h2{font-size:clamp(26px,8vw,34px)}
+  .lead{font-size:16px}
+  .name{font-size:clamp(46px,15vw,62px)}
+  .frame{width:min(78vw,300px)}
+  .sig{letter-spacing:.3em;text-indent:.3em;font-size:11.5px;overflow-wrap:anywhere}
+  .stats div{padding:14px 8px 16px}
+  .page{min-height:0;padding:20px 16px}
+  .role-in{padding:22px 18px}
+  .honest{padding:16px}
+  .faq summary{font-size:16px;padding-block:16px}
+  .syscta{padding:24px 20px}
+  .syscta .btn{flex:1 1 100%}
+  .gh-profile{padding-inline:18px;text-align:center}
+  .gh-card{padding:22px 18px}
+  #load .lname{font-size:clamp(19px,6.4vw,36px);letter-spacing:.22em;text-indent:.22em}
+  #pc{font-size:clamp(82px,26vw,190px)}
+  /* laptop screen chrome compacts so the sheet itself gets the room */
+  .xlribbon,.xlstatus{display:none}
+  .lid-front{padding:13px 9px 20px}
+  .xltitle{padding:5px 8px;font-size:11px;gap:6px;align-items:center}
+  .xltitle b{flex:1 1 0;line-height:1.35}
+  .xltitle .xlicon{width:18px;height:18px;font-size:11px}
+  .xltitle .sampletag{flex:none;font-size:10px;padding:1px 8px}
+  .xlformula{padding:4px 8px;font-size:11.5px;gap:8px}
+  .xlformula code{font-size:11px}
+  .namebox{padding-inline:7px 16px}
+  .xltabs{padding-inline:6px}
+  .xltabs.tabs button{flex:1 1 30%;padding:8px 6px;font-size:12.5px}
+  .xltabs .plus{display:none}
+  .xltools{padding:10px 10px 8px;gap:8px}
+  .legend{font-size:11.5px;gap:6px 12px}
+  #zoomBtn{padding-inline:14px}
+  .kpis{padding:10px 10px 0;gap:8px}
+  .kpi{padding:10px 12px}
+  .kpi b{font-size:20px}
+  .xlcheck{margin:12px 10px 0;padding:10px 12px;font-size:12px}
+  .bars{padding-inline:10px}
+  /* sheet rows reflow instead of clipping numbers or labels */
+  .sheet{padding:12px 10px 14px}
+  .sheet table,.sheet tbody{display:block}
+  .sheet tr{display:flex;flex-wrap:wrap}
+  .sheet tr>*:first-child{display:none}
+  .sheet th{display:none}
+  .sheet td{flex:1 1 21%;min-width:0;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;padding:7px 4px;font-size:12px}
+  .sheet td.lbl{flex:1 1 100%;font-weight:700;text-align:left}
+  .sheet tr.hd td.lbl{flex:1 1 21%;font-weight:700;font-size:11.5px}
+  .zoomcard .sheet td{font-size:12.5px;padding:8px 5px}
+}
+@media(max-width:480px){
+  .laptop.open .lap-stage{height:146cqw}
+  .lid{height:116cqw}
+  .legend{display:none}
+  #zoom .legend{display:flex}
+  .xltools{justify-content:flex-end;padding:8px 10px}
+  #zoom .xltools{justify-content:space-between}
+  .xltabs.tabs button{font-size:11.5px;padding-inline:2px}
+}
+@media(max-width:400px){
+  .plats{grid-template-columns:1fr 1fr}
+  .plat svg{width:44px;height:44px}
+  .plat b{font-size:14.5px}
+  .heroplats a{padding-inline:12px;font-size:13px}
+  .lap-ctl .btn{flex:1 1 100%}
+  .jctl button{padding-inline:16px}
+  .excheck{font-size:11.5px}
+}
+/* short landscape screens (phones on their side): keep the hero side by side */
+@media(max-height:540px) and (orientation:landscape){
+  section{padding-block:44px}
+  #pc{font-size:clamp(54px,30dvh,150px)}
+  #load .lname{margin-top:8px}
+  #enter{margin-block:26px 8px}
+  .lbar{margin-top:14px}
+}
+@media(max-width:920px) and (max-height:540px) and (orientation:landscape){
+  .hero{grid-template-columns:1.08fr .92fr;padding-block:26px 0;gap:26px}
+  .name{font-size:clamp(38px,7vw,60px);margin-top:14px}
+  .frame{width:min(30vw,238px)}
+  .pic{margin-top:0}
+  .acts{margin-top:18px}
+  .acts .btn{flex:0 1 auto}
+  .heroplats{margin-top:16px}
+  .stats{grid-template-columns:repeat(5,1fr)}
+  .stats div{border-top:0}
+  .stats div:nth-child(4){border-inline-start:1px solid rgba(238,244,240,.14)}
+  .stats b{font-size:30px}
+  .stats small{font-size:11.5px}
 }
 </style>
 </head>
@@ -810,7 +1005,7 @@ body.entered .hero .pic{animation:up 1s .25s cubic-bezier(.2,.8,.2,1) both}
       </button>
     </div>
     <p class="lap-hint" data-ar="بعد الفتح: بدّل بين الشيتات الستة، ومرّر جوّه الشاشة، أو ادخلها بملء الشاشة." data-en="Once open: switch between the six sheets, scroll inside the screen, or enter it full-screen.">Once open: switch between the six sheets, scroll inside the screen, or enter it full-screen.</p>
-    <noscript><style>.lap-stage{height:80cqw}.lid{transform:rotateX(6deg)}.lid-front{visibility:visible!important}.lid-back{display:none}.lap-ctl,.lap-hint{display:none}@media(max-width:900px){.lap-stage{height:98cqw}}@media(max-width:640px){.lap-stage{height:136cqw}}</style></noscript>
+    <noscript><style>.lap-stage{height:80cqw}.lid{transform:rotateX(6deg)}.lid-front{visibility:visible!important}.lid-back{display:none}.lap-ctl,.lap-hint{display:none}@media(max-width:900px){.lap-stage{height:98cqw}}@media(max-width:640px){.lap-stage{height:136cqw}}@media(max-width:480px){.lap-stage{height:146cqw}}</style></noscript>
     <div id="zoom" hidden role="dialog" aria-modal="true" aria-label="Laptop screen, full view">
       <div class="zoomcard">
         <div class="zoomhead"><b data-ar="جوّه اللابتوب — شغلي كامل ببيانات تجريبية" data-en="Inside the laptop — my work in full, sample data">Inside the laptop — my work in full, sample data</b><span class="sampletag">SAMPLE</span>
