@@ -1345,6 +1345,47 @@ html:has(body.lock){overflow:hidden}
 .liblabel{margin:18px 0 0;color:var(--clay2);font-weight:700;font-size:13px}
 .libchips{margin-top:10px}
 
+/* Mizan ERP: featured live app, first item inside the laptop folder */
+.mizan-app{grid-column:1/-1;display:flex;align-items:center;gap:16px;text-decoration:none;
+  border-radius:16px;padding:16px 18px;color:#eef4f0;min-height:44px;min-width:0;
+  background:radial-gradient(420px 200px at 92% -30%,rgba(224,138,78,.5),transparent 62%),
+    linear-gradient(150deg,#10554d,#072723 74%);
+  border:1.5px solid rgba(224,138,78,.65);
+  box-shadow:0 20px 36px -20px rgba(7,39,35,.85),inset 0 1px 0 rgba(255,255,255,.22);
+  transition:transform .25s,border-color .25s,box-shadow .25s}
+.mizan-app:hover{transform:translateY(-2px);border-color:var(--clay2);
+  box-shadow:0 26px 44px -20px rgba(7,39,35,.9),inset 0 1px 0 rgba(255,255,255,.25)}
+.mizan-app:focus-visible{outline:3px solid var(--clay2);outline-offset:2px}
+.mizan-ic{flex:none;width:60px;height:60px;border-radius:16px;display:grid;place-items:center;
+  background:linear-gradient(155deg,#e08a4e,#c2571f 72%);color:#fff;
+  box-shadow:0 14px 24px -10px rgba(194,87,31,.85),inset 0 1px 0 rgba(255,255,255,.5)}
+.mizan-ic svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.7;
+  stroke-linecap:round;stroke-linejoin:round}
+.mizan-txt{flex:1;min-width:0}
+.mizan-tag{display:inline-block;background:rgba(53,194,110,.18);color:#7ee2a8;
+  border:1px solid rgba(53,194,110,.5);font-size:10px;font-weight:700;letter-spacing:.1em;
+  border-radius:999px;padding:1px 10px}
+.mizan-txt b{display:block;font-size:clamp(18px,2.6vw,23px);line-height:1.35;color:#fff;margin-top:5px}
+.mizan-txt small{display:block;color:#c3d8cf;font-size:12.5px;line-height:1.6;margin-top:2px}
+.mizan-go{flex:none;background:var(--clay);color:#fff;font-weight:700;font-size:13.5px;
+  border-radius:999px;padding:11px 20px;box-shadow:0 12px 24px -10px rgba(194,87,31,.85);
+  white-space:nowrap}
+.mizan-app:hover .mizan-go{background:#a84a18}
+[dir="rtl"] .mizan-app{direction:rtl;text-align:right}
+@media(max-width:640px){
+  .mizan-app{gap:12px;padding:13px 14px;border-radius:14px}
+  .mizan-ic{width:48px;height:48px;border-radius:13px}
+  .mizan-ic svg{width:27px;height:27px}
+  .mizan-txt b{font-size:16.5px}
+  .mizan-txt small{font-size:11.5px}
+  .mizan-go{padding:9px 13px;font-size:12px}
+}
+@media(max-width:480px){
+  .mizan-app{flex-wrap:wrap}
+  .mizan-txt{flex:1 1 180px}
+  .mizan-go{margin-inline-start:auto;padding:9px 16px}
+}
+
 .zoomcard{min-width:0;max-width:100%}
 #zoomBody,.screen,.wb,.screen-scroll,.desk,.desk-win{min-width:0;max-width:100%}
 .kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -1415,9 +1456,9 @@ html:has(body.lock){overflow:hidden}
         <div id="screenHome" hidden>
 <div class="screen" id="lapScreen" data-view="desktop">
               <div class="desk" id="deskView">
-                <div class="desk-bar"><span class="mono">AE.</span><span class="who">Ahmed Ezzat · Excel</span></div>
+                <div class="desk-bar"><span class="mono">AE.</span><span class="who">Ahmed Ezzat · ERP + Excel</span></div>
                 <div class="desk-win">
-                  <div class="desk-winbar"><span aria-hidden="true">▦</span><b data-ar="ملفات Excel — شغلي" data-en="Excel files — my work">Excel files — my work</b><span class="path">Ahmed Ezzat / Portfolio / Excel</span><span class="wdots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+                  <div class="desk-winbar"><span aria-hidden="true">▦</span><b data-ar="شغلي — ميزان ERP وملفات Excel" data-en="My work — Mizan ERP &amp; Excel files">My work — Mizan ERP &amp; Excel files</b><span class="path">Ahmed Ezzat / Portfolio / Mizan ERP + Excel</span><span class="wdots" aria-hidden="true"><i></i><i></i><i></i></span></div>
                   <div class="desk-body">
                     <div class="desk-side" role="group" aria-label="Filter files">
                       <h4 data-ar="المجلدات" data-en="Folders">Folders</h4>
@@ -1426,11 +1467,11 @@ html:has(body.lock){overflow:hidden}
                       <button type="button" data-filter="treasury" aria-pressed="false" data-ar="خزينة وبنك" data-en="Treasury &amp; bank">Treasury &amp; bank</button>
                       <button type="button" data-filter="cost" aria-pressed="false" data-ar="مخزون وتكلفة" data-en="Inventory &amp; cost">Inventory &amp; cost</button>
                       <button type="button" data-filter="systems" aria-pressed="false" data-ar="أنظمة متكاملة" data-en="Integrated systems">Integrated systems</button>
-                      <div class="side-note" data-ar="كل ملف — افتح أي ملف لترى الشيت والمعادلات والفحوصات." data-en="Open any file to see the sheet, formulas and checks.">Open any file to see the sheet, formulas and checks.</div>
+                      <div class="side-note" data-ar="ميزان ERP في الأول — دوس عليه يفتح البرنامج الحي. وافتح أي ملف Excel لترى الشيت والمعادلات والفحوصات." data-en="Mizan ERP is first — tap it to open the live app. Open any Excel file to see the sheet, formulas and checks.">Mizan ERP is first — tap it to open the live app. Open any Excel file to see the sheet, formulas and checks.</div>
                     </div>
-                    <div class="file-grid" id="fileGrid" role="list" aria-label="Excel files"></div>
+                    <div class="file-grid" id="fileGrid" role="list" aria-label="Mizan ERP and Excel files"></div>
                   </div>
-                  <div class="desk-status"><span id="fileCount">16 Excel files</span><span>EGP</span></div>
+                  <div class="desk-status"><span id="fileCount">Mizan ERP + 16 Excel files</span><span>EGP</span></div>
                 </div>
               </div>
               <div class="wb" id="wbView">
@@ -2445,17 +2486,29 @@ html:has(body.lock){overflow:hidden}
   var fileGrid=document.getElementById("fileGrid"), fileCount=document.getElementById("fileCount"),
       lapScreenEl=document.getElementById("lapScreen"), currentFile=null, currentTab="main",
       currentFilter="all";
+  function mizanTile(){
+    var ar=lang==="ar";
+    return '<a class="mizan-app" role="listitem" href="https://ahmedezzat72.github.io/mizan-erp/" target="_blank" rel="noopener" aria-label="'+
+      (ar?"ميزان ERP — نظام ERP متكامل، افتح البرنامج الحي في تاب جديد":"Mizan ERP — integrated ERP system, open the live app in a new tab")+'">'+
+      '<span class="mizan-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 6l-6 0M12 6l6 0"/><path d="M6 6l-2.6 5.2a3.4 3.4 0 0 0 5.2 0L6 6zM18 6l-2.6 5.2a3.4 3.4 0 0 0 5.2 0L18 6z"/><path d="M12 9v9M8.5 21h7M12 18v3"/></svg></span>'+
+      '<span class="mizan-txt"><span class="mizan-tag">'+(ar?"تطبيق ويب حي":"LIVE WEB APP")+'</span>'+
+      '<b>'+(ar?"ميزان ERP | Mizan ERP":"Mizan ERP | ميزان ERP")+'</b>'+
+      '<small>'+(ar?"نظام ERP متكامل — محاسبة ومبيعات ومشتريات ومخزون وخزينة ورواتب وتقارير وفروع، كل حركة بتترحل لحظيًا.":
+        "Integrated ERP system — accounting, sales, purchases, inventory, treasury, payroll, reports and branches, posting instantly.")+'</small></span>'+
+      '<span class="mizan-go">'+(ar?"افتح البرنامج ↗":"Open live app ↗")+'</span></a>';
+  }
   function renderFiles(filter){
     currentFilter=filter;
     var shown=files.filter(function(f){ return filter==="all" || f.cat===filter; });
-    fileGrid.innerHTML=shown.map(function(f){
+    var showMizan=(filter==="all" || filter==="systems");
+    fileGrid.innerHTML=(showMizan?mizanTile():"")+shown.map(function(f){
       return '<button type="button" class="xlfile" role="listitem" data-file="'+f.id+'" aria-label="'+
         f.title[lang]+" — "+f.file+'"><span class="fic" aria-hidden="true"><b>X</b></span>'+
         '<span class="fname">'+f.file.replace(/_/g,"_<wbr>")+'</span><span class="ftitle">'+f.title[lang]+"</span></button>";
     }).join("");
     fileCount.textContent = lang==="ar"
-      ? shown.length+" ملف Excel"
-      : shown.length+" Excel files";
+      ? (showMizan?"ميزان ERP + ":"")+shown.length+" ملف Excel"
+      : (showMizan?"Mizan ERP + ":"")+shown.length+" Excel files";
     fileGrid.querySelectorAll(".xlfile").forEach(function(btn){
       btn.addEventListener("click",function(){ openFile(btn.getAttribute("data-file")); });
     });
