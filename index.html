@@ -1406,6 +1406,11 @@ html:has(body.lock){overflow:hidden}
 .kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
 .sheet table{width:100%;max-width:100%}
 @media(max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* #github is a div inside #work, not a section: give it the same anchor offset so its eyebrow clears the sticky header */
+.gh-sec{scroll-margin-top:96px}
+@media(max-width:1120px){.gh-sec{scroll-margin-top:104px}}
+@media(max-width:860px){.gh-sec{scroll-margin-top:88px}}
+@media(max-width:560px){.gh-sec{scroll-margin-top:84px}}
 </style>
 </head>
 <body class="lock">
