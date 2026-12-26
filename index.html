@@ -1324,6 +1324,21 @@ html:has(body.lock){overflow:hidden}
 }
 @media(max-width:1020px){.gh-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:640px){.gh-grid{grid-template-columns:repeat(2,1fr);gap:10px}.gh-card{padding:15px 13px}.gh-card p{display:none}}
+/* hybrid: Mizan featured + 5 champions + one big GitHub button (Ahmed, 2026-12-26) */
+.gh-grid{grid-template-columns:repeat(6,1fr)}
+.gh-card{grid-column:span 2}
+.gh-card:nth-child(4),.gh-card:nth-child(5){grid-column:span 3}
+.gh-all{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 16px;margin-top:18px;
+  padding:22px 26px;border-radius:16px;border:1.5px solid rgba(224,138,78,.65);text-decoration:none;color:#fff;
+  background:linear-gradient(150deg,rgba(194,87,31,.42),rgba(238,244,240,.07));font-weight:800;font-size:clamp(17px,2.4vw,22px);
+  min-height:64px;text-align:center;transition:transform .25s,background .25s}
+.gh-all:hover{transform:translateY(-3px);background:linear-gradient(150deg,rgba(194,87,31,.55),rgba(238,244,240,.11))}
+.gh-all b{font-size:clamp(26px,4vw,38px);color:var(--clay2);line-height:1}
+.gh-all span:nth-child(3){font-size:14px;font-weight:600;color:#c3d8cf}
+.gh-all-go{color:var(--clay2)}
+@media(max-width:1020px){.gh-grid{grid-template-columns:repeat(2,1fr)}.gh-card,.gh-card:nth-child(4){grid-column:auto}.gh-card:nth-child(5){grid-column:span 2}}
+@media(max-width:640px){.gh-grid{grid-template-columns:repeat(2,1fr)}.gh-card:nth-child(5){grid-column:span 2}.gh-all{padding:18px 14px}}
+
 /* platforms: much smaller, each with its own brand mark */
 .plats{grid-template-columns:repeat(5,1fr);gap:10px;margin-top:26px}
 .plat{padding:14px 6px 12px;gap:3px;border-radius:12px}
@@ -1624,7 +1639,7 @@ html:has(body.lock){overflow:hidden}
       <div>
         <div class="kick" data-ar="مشاريعي على GitHub" data-en="My GitHub projects">My GitHub projects</div>
         <h3 data-ar="تطبيقات ويب حية — دوس وجرّب بنفسك" data-en="Live web apps — click and try them yourself">Live web apps — click and try them yourself</h3>
-        <p data-ar="ثلاثة عشر تطبيق محاسبة شغالين على الويب، في مقدمتهم نظام ERP متكامل، وبينهم أحدث تطبيقين: برج متابعة تقارير نهاية الشهر وسجل الشيكات: دوس على أي تطبيق يفتح الموقع الحي نفسه على طول وتجرّبه، ولو عايز الكود أو تنزّله وتعدّل عليه هتلاقي رابط المستودع تحته." data-en="Thirteen accounting apps running live on the web, led by a full ERP system, including the two newest: the Month-End Reporting Control Tower and the Cheque Register: click any app and the live site itself opens so you can try it; the repository link under it is there if you want the code to download and edit.">Thirteen accounting apps running live on the web, led by a full ERP system, including the two newest: the Month-End Reporting Control Tower and the Cheque Register: click any app and the live site itself opens so you can try it; the repository link under it is there if you want the code to download and edit.</p>
+        <p data-ar="في المقدمة نظام ERP متكامل، وبعده خمسة تطبيقات أبطال من أقوى شغلي: دوس على أي تطبيق يفتح الموقع الحي نفسه على طول وتجرّبه، ولو عايز الكود أو تنزّله وتعدّل عليه هتلاقي رابط المستودع تحته. وكل مشاريعي الباقية موجودة على GitHub في الزرار اللي تحت." data-en="Led by a full ERP system, then five champion apps from my strongest work: click any app and the live site itself opens so you can try it; the repository link under it is there if you want the code to download and edit. Every other project lives on GitHub, through the button below.">Led by a full ERP system, then five champion apps from my strongest work: click any app and the live site itself opens so you can try it; the repository link under it is there if you want the code to download and edit. Every other project lives on GitHub, through the button below.</p>
       </div>
       <a class="gh-profile" href="https://github.com/ahmedezzat72" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 1.11.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><span data-ar="بروفايل GitHub — ahmedezzat72@" data-en="GitHub profile — @ahmedezzat72">GitHub profile — @ahmedezzat72</span></a>
     </div>
@@ -1653,52 +1668,12 @@ html:has(body.lock){overflow:hidden}
     <div class="gh-grid">
       <article class="gh-card rv">
         <span class="live-tag">● LIVE APP</span>
-        <span class="repo">cheque-register-control</span>
-        <h4><a href="https://ahmedezzat72.github.io/cheque-register-control/" target="_blank" rel="noopener" data-ar="سجل الشيكات والرقابة عليها" data-en="Cheque Register Control">Cheque Register Control</a></h4>
-        <p data-ar="شيكات واردة وصادرة وآجلة ومرتجعة ومتابعة استبدالها." data-en="Received, issued and post-dated cheques, bounces and replacements tracked.">Received, issued and post-dated cheques, bounces and replacements tracked.</p>
+        <span class="repo">restaurant-multi-branch-finance-erp</span>
+        <h4><a href="https://ahmedezzat72.github.io/restaurant-multi-branch-finance-erp/" target="_blank" rel="noopener" data-ar="مالية مطاعم متعددة الفروع" data-en="Restaurant Multi-Branch Finance">Restaurant Multi-Branch Finance</a></h4>
+        <p data-ar="مبيعات وتحصيلات يومية وعمولات وقائمة دخل لكل فرع وللمجموعة." data-en="Daily sales vs collections, commissions and P&amp;L per branch and combined.">Daily sales vs collections, commissions and P&amp;L per branch and combined.</p>
         <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/cheque-register-control/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
-          <a class="repo-link" href="https://github.com/ahmedezzat72/cheque-register-control" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
-        </div>
-      </article>
-      <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
-        <span class="repo">month-end-reporting-control-tower</span>
-        <h4><a href="https://ahmedezzat72.github.io/month-end-reporting-control-tower/" target="_blank" rel="noopener" data-ar="برج متابعة تقارير نهاية الشهر" data-en="Month-End Reporting Control Tower">Month-End Reporting Control Tower</a></h4>
-        <p data-ar="مهام ومسؤولون ومواعيد وبنود مفتوحة حتى جاهزية التقارير." data-en="Tasks, owners, due days and open items through reporting readiness.">Tasks, owners, due days and open items through reporting readiness.</p>
-        <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/month-end-reporting-control-tower/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
-          <a class="repo-link" href="https://github.com/ahmedezzat72/month-end-reporting-control-tower" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
-        </div>
-      </article>
-      <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
-        <span class="repo">supplier-payables-aging-tracker</span>
-        <h4><a href="https://ahmedezzat72.github.io/supplier-payables-aging-tracker/" target="_blank" rel="noopener" data-ar="أعمار مستحقات الموردين" data-en="Supplier Payables Aging">Supplier Payables Aging</a></h4>
-        <p data-ar="مستحقات الموردين وخطة سداد 7 أيام والحجز ومطابقة الكشف." data-en="Supplier payables with a 7-day payment run, holds and statement matching.">Supplier payables with a 7-day payment run, holds and statement matching.</p>
-        <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/supplier-payables-aging-tracker/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
-          <a class="repo-link" href="https://github.com/ahmedezzat72/supplier-payables-aging-tracker" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
-        </div>
-      </article>
-      <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
-        <span class="repo">inventory-count-variance-control</span>
-        <h4><a href="https://ahmedezzat72.github.io/inventory-count-variance-control/" target="_blank" rel="noopener" data-ar="جرد المخزون والفروق" data-en="Inventory Count & Variance">Inventory Count & Variance</a></h4>
-        <p data-ar="الجرد الفعلي قصاد الدفتري، والفروق مُقيَّمة." data-en="Stock counts against book quantities, variances valued.">Stock counts against book quantities, variances valued.</p>
-        <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/inventory-count-variance-control/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
-          <a class="repo-link" href="https://github.com/ahmedezzat72/inventory-count-variance-control" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
-        </div>
-      </article>
-      <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
-        <span class="repo">import-shipment-landed-cost-tracker</span>
-        <h4><a href="https://ahmedezzat72.github.io/import-shipment-landed-cost-tracker/" target="_blank" rel="noopener" data-ar="تكلفة الشحنة المستوردة" data-en="Import Landed Cost">Import Landed Cost</a></h4>
-        <p data-ar="الجمارك والشحن والمصروفات موزعة حتى تكلفة الوحدة." data-en="Customs, freight and charges allocated to unit cost.">Customs, freight and charges allocated to unit cost.</p>
-        <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/import-shipment-landed-cost-tracker/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
-          <a class="repo-link" href="https://github.com/ahmedezzat72/import-shipment-landed-cost-tracker" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
+          <a class="live-link" href="https://ahmedezzat72.github.io/restaurant-multi-branch-finance-erp/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
+          <a class="repo-link" href="https://github.com/ahmedezzat72/restaurant-multi-branch-finance-erp" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
         </div>
       </article>
       <article class="gh-card rv">
@@ -1723,55 +1698,31 @@ html:has(body.lock){overflow:hidden}
       </article>
       <article class="gh-card rv">
         <span class="live-tag">● LIVE APP</span>
-        <span class="repo">services-projects-erp</span>
-        <h4><a href="https://ahmedezzat72.github.io/services-projects-erp/" target="_blank" rel="noopener" data-ar="نظام خدمات ومشاريع" data-en="Services & Projects ERP">Services & Projects ERP</a></h4>
-        <p data-ar="مشاريع وفوترة وتحصيل لشغل الخدمات." data-en="Projects, invoicing and collections for service work.">Projects, invoicing and collections for service work.</p>
+        <span class="repo">supplier-payables-aging-tracker</span>
+        <h4><a href="https://ahmedezzat72.github.io/supplier-payables-aging-tracker/" target="_blank" rel="noopener" data-ar="أعمار مستحقات الموردين" data-en="Supplier Payables Aging">Supplier Payables Aging</a></h4>
+        <p data-ar="مستحقات الموردين وخطة سداد 7 أيام والحجز ومطابقة الكشف." data-en="Supplier payables with a 7-day payment run, holds and statement matching.">Supplier payables with a 7-day payment run, holds and statement matching.</p>
         <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/services-projects-erp/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
-          <a class="repo-link" href="https://github.com/ahmedezzat72/services-projects-erp" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
+          <a class="live-link" href="https://ahmedezzat72.github.io/supplier-payables-aging-tracker/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
+          <a class="repo-link" href="https://github.com/ahmedezzat72/supplier-payables-aging-tracker" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
         </div>
       </article>
       <article class="gh-card rv">
         <span class="live-tag">● LIVE APP</span>
-        <span class="repo">ecommerce-seller-finance</span>
-        <h4><a href="https://ahmedezzat72.github.io/ecommerce-seller-finance/" target="_blank" rel="noopener" data-ar="مالية بائع التجارة الإلكترونية" data-en="E-commerce Seller Finance">E-commerce Seller Finance</a></h4>
-        <p data-ar="مبيعات المنصات ورسومها وتسوياتها مُطابَقة." data-en="Marketplace sales, fees and settlements reconciled.">Marketplace sales, fees and settlements reconciled.</p>
+        <span class="repo">cheque-register-control</span>
+        <h4><a href="https://ahmedezzat72.github.io/cheque-register-control/" target="_blank" rel="noopener" data-ar="سجل الشيكات والرقابة عليها" data-en="Cheque Register Control">Cheque Register Control</a></h4>
+        <p data-ar="شيكات واردة وصادرة وآجلة ومرتجعة ومتابعة استبدالها." data-en="Received, issued and post-dated cheques, bounces and replacements tracked.">Received, issued and post-dated cheques, bounces and replacements tracked.</p>
         <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/ecommerce-seller-finance/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
-          <a class="repo-link" href="https://github.com/ahmedezzat72/ecommerce-seller-finance" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
-        </div>
-      </article>
-      <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
-        <span class="repo">cash-treasury-daily-control</span>
-        <h4><a href="https://ahmedezzat72.github.io/cash-treasury-daily-control/" target="_blank" rel="noopener" data-ar="الخزينة اليومية" data-en="Daily Cash & Treasury">Daily Cash & Treasury</a></h4>
-        <p data-ar="مقبوضات ومدفوعات الخزينة ورصيد الإغلاق يوميًا." data-en="Daily treasury receipts, payments and closing balance.">Daily treasury receipts, payments and closing balance.</p>
-        <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/cash-treasury-daily-control/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
-          <a class="repo-link" href="https://github.com/ahmedezzat72/cash-treasury-daily-control" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
-        </div>
-      </article>
-      <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
-        <span class="repo">customer-collections-credit-control</span>
-        <h4><a href="https://ahmedezzat72.github.io/customer-collections-credit-control/" target="_blank" rel="noopener" data-ar="التحصيل وحدود الائتمان" data-en="Collections & Credit Control">Collections & Credit Control</a></h4>
-        <p data-ar="عملاء وشروط سداد ومتابعة المتأخرات." data-en="Receivables, terms and overdue follow-up.">Receivables, terms and overdue follow-up.</p>
-        <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/customer-collections-credit-control/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
-          <a class="repo-link" href="https://github.com/ahmedezzat72/customer-collections-credit-control" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
-        </div>
-      </article>
-      <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
-        <span class="repo">accounting-web-tools-and-game</span>
-        <h4><a href="https://ahmedezzat72.github.io/accounting-web-tools-and-game/" target="_blank" rel="noopener" data-ar="أدوات محاسبة على الويب ولعبة" data-en="Accounting Web Tools & Game">Accounting Web Tools & Game</a></h4>
-        <p data-ar="حاسبات وأدوات محاسبية صغيرة، مع لعبة." data-en="Small accounting calculators and tools, plus a game.">Small accounting calculators and tools, plus a game.</p>
-        <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/accounting-web-tools-and-game/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
-          <a class="repo-link" href="https://github.com/ahmedezzat72/accounting-web-tools-and-game" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
+          <a class="live-link" href="https://ahmedezzat72.github.io/cheque-register-control/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
+          <a class="repo-link" href="https://github.com/ahmedezzat72/cheque-register-control" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
         </div>
       </article>
     </div>
+    <a class="gh-all rv" href="https://github.com/ahmedezzat72" target="_blank" rel="noopener">
+      <span data-ar="كل المشاريع على GitHub" data-en="All my projects on GitHub">All my projects on GitHub</span>
+      <b id="ghRepoCount" dir="ltr">31</b>
+      <span data-ar="مشروع عام — تطبيقات وأنظمة Excel وأدوات" data-en="public projects — apps, Excel systems and tools">public projects — apps, Excel systems and tools</span>
+      <span class="gh-all-go" aria-hidden="true">↗</span>
+    </a>
   </div>
 </div></section>
 
@@ -2824,6 +2775,12 @@ html:has(body.lock){overflow:hidden}
   renderFiles("all");
   onScroll();
 })();
+
+  /* live public-repo count for the big GitHub button; static fallback stays if API fails */
+  (function(){var el=document.getElementById("ghRepoCount");if(!el||!window.fetch)return;
+    fetch("https://api.github.com/users/ahmedezzat72").then(function(r){return r.ok?r.json():null;})
+    .then(function(d){if(d&&typeof d.public_repos==="number"&&d.public_repos>0)el.textContent=d.public_repos;})
+    .catch(function(){});})();
 </script>
 <div id="cursor" aria-hidden="true"></div>
 </body>
