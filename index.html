@@ -34,7 +34,7 @@
 <style>
 :root{
   --paper:#f4f6f3; --panel:#ffffff; --ink:#12211e; --mut:#52655f;
-  --teal:#0b3d38; --teal2:#10554d; --deep:#072723; --clay:#c2571f; --clay2:#e08a4e;
+  --teal:#0b3d38; --teal2:#10554d; --deep:#072723; --clay:#a84a18; --clay2:#e08a4e;
   --mint:#dcebe4; --line:rgba(11,61,56,.16); --line2:rgba(11,61,56,.34);
   --d:'IBM Plex Sans','IBM Plex Sans Arabic',sans-serif; --b:'IBM Plex Sans','IBM Plex Sans Arabic',sans-serif; --m:'IBM Plex Mono',ui-monospace,monospace;
   --shadow:0 1px 2px rgba(7,39,35,.06),0 18px 36px -22px rgba(7,39,35,.35);
@@ -1429,6 +1429,20 @@ html:has(body.lock){overflow:hidden}
 @media(max-width:860px){.gh-sec{scroll-margin-top:88px}}
 @media(max-width:560px){.gh-sec{scroll-margin-top:84px}}
 </style>
+
+<style>
+/* wording/visual pass: readable minimums, contrast, touch, no truncation */
+.badge,.feat-tag,.live-tag,.mizan-tag{font-size:11.5px;letter-spacing:.08em}
+.plat small{font-size:12px}.plat .desc{font-size:12.5px;line-height:1.55}.plat .open{font-size:12px}
+.gh-card .repo{font-size:12px}.stats small{font-size:12.5px;line-height:1.5}
+.excheck,.legend{font-size:12.5px}.fact small{font-size:13px}
+.nav nav a,.lang{display:inline-flex;align-items:center;min-height:44px}
+.ex th,.sheet th{white-space:normal;overflow-wrap:break-word}
+.plat b,.gh-card h4,.sys h4{overflow-wrap:anywhere}
+img{max-width:100%;height:auto}
+@media(max-width:480px){.plats{grid-template-columns:repeat(2,1fr)}.plat{padding:18px 8px 14px}.plat b{font-size:14px}}
+@media(max-width:400px){.gh-grid{grid-template-columns:1fr 1fr}.file-grid{grid-template-columns:repeat(2,1fr)}.xlfile .ftitle{font-size:11.5px}}
+</style>
 </head>
 <body class="lock">
 <div id="load" role="dialog" aria-label="Ahmed Ezzat — Portfolio">
@@ -1468,14 +1482,14 @@ html:has(body.lock){overflow:hidden}
       <span class="avail"><i></i><span data-ar="متاح لمشاريع عمل حر جزئي" data-en="Available for part-time freelance projects">Available for part-time freelance projects</span></span>
       <h1 class="name"><span>AHMED</span><span>EZZAT</span></h1>
       <div class="arname" data-ar="أحمد عزت أحمد" data-en="Ahmed Ezzat Ahmed">Ahmed Ezzat Ahmed</div>
-      <p class="iam" data-ar="أنا أحمد عزت — محاسب تقارير مالية ومطابقة إيرادات، أبني أنظمة Excel تُظهر لأصحاب المطاعم والشركات ربحهم الحقيقي." data-en="I am Ahmed Ezzat — a financial reporting &amp; revenue reconciliation accountant building Excel systems that show owners their real profit.">I am Ahmed Ezzat — a financial reporting &amp; revenue reconciliation accountant building Excel systems that show owners their real profit.</p>
+      <p class="iam" data-ar="أنا أحمد عزت — محاسب تقارير مالية ومطابقة إيرادات، أبني أنظمة Excel تظهر لأصحاب المطاعم والشركات ربحهم الحقيقي." data-en="I am Ahmed Ezzat — a financial reporting &amp; revenue reconciliation accountant building Excel systems that show owners their real profit.">I am Ahmed Ezzat — a financial reporting &amp; revenue reconciliation accountant building Excel systems that show owners their real profit.</p>
       <p class="role" data-ar="محاسب تقارير مالية ومطابقة إيرادات<br>وأنظمة Excel محاسبية" data-en="Financial Reporting &amp; Revenue Reconciliation Accountant<br>Excel Accounting Systems">Financial Reporting &amp; Revenue Reconciliation Accountant<br>Excel Accounting Systems</p>
       <p class="who" data-ar="أساعد أصحاب <b>المطاعم والشركات الصغيرة</b> يعرفوا ربحهم الحقيقي كل شهر — بمطابقة كل جنيه مبيعات مع تحصيله." data-en="I help <b>restaurant owners and small businesses</b> know their real profit every month — by matching every pound of sales to its collection.">I help <b>restaurant owners and small businesses</b> know their real profit every month — by matching every pound of sales to its collection.</p>
       <div class="acts">
-        <a class="btn f" href="https://wa.me/201098176651?text=Hello%20Ahmed%2C%20I%20saw%20your%20portfolio%20and%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" data-ar="كلّمني على واتساب" data-en="Message me on WhatsApp">Message me on WhatsApp</a>
+        <a class="btn f" href="https://wa.me/201098176651?text=Hello%20Ahmed%2C%20I%20saw%20your%20portfolio%20and%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" data-ar="كلمني على واتساب" data-en="Message me on WhatsApp">Message me on WhatsApp</a>
         <a class="btn gh" href="https://github.com/ahmedezzat72" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 1.11.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><span data-ar="مشاريعي على GitHub" data-en="My GitHub projects">My GitHub projects</span></a>
       </div>
-      <p class="scrollhint"><span data-ar="القاهرة · عمل عن بُعد — انزل شوف شغلي" data-en="Cairo · Remote — scroll down and see my work">Cairo · Remote — scroll down and see my work</span> <span class="arr" aria-hidden="true">↓</span></p>
+      <p class="scrollhint"><span data-ar="القاهرة · عمل عن بعد — انزل شوف شغلي" data-en="Cairo · Remote — scroll down and see my work">Cairo · Remote — scroll down and see my work</span> <span class="arr" aria-hidden="true">↓</span></p>
     </div>
     <div class="scene-wrap">
       <div class="laptop rv" id="laptop">
@@ -1504,7 +1518,7 @@ html:has(body.lock){overflow:hidden}
                       <button type="button" data-filter="treasury" aria-pressed="false" data-ar="خزينة وبنك" data-en="Treasury &amp; bank">Treasury &amp; bank</button>
                       <button type="button" data-filter="cost" aria-pressed="false" data-ar="مخزون وتكلفة" data-en="Inventory &amp; cost">Inventory &amp; cost</button>
                       <button type="button" data-filter="systems" aria-pressed="false" data-ar="أنظمة متكاملة" data-en="Integrated systems">Integrated systems</button>
-                      <div class="side-note" data-ar="ميزان ERP في الأول — دوس عليه يفتح البرنامج الحي. وافتح أي ملف Excel لترى الشيت والمعادلات والفحوصات." data-en="Mizan ERP is first — tap it to open the live app. Open any Excel file to see the sheet, formulas and checks.">Mizan ERP is first — tap it to open the live app. Open any Excel file to see the sheet, formulas and checks.</div>
+                      <div class="side-note" data-ar="ميزان ERP في الأول — دوس عليه يفتح البرنامج. وافتح أي ملف Excel لترى الشيت والمعادلات والفحوصات." data-en="Mizan ERP is first — tap it to open the app. Open any Excel file to see the sheet, formulas and checks.">Mizan ERP is first — tap it to open the app. Open any Excel file to see the sheet, formulas and checks.</div>
                     </div>
                     <div class="file-grid" id="fileGrid" role="list" aria-label="Mizan ERP and Excel files"></div>
                   </div>
@@ -1539,9 +1553,9 @@ html:has(body.lock){overflow:hidden}
   </div>
   <div class="stats rv">
     <div><b>~3</b><small data-ar="سنوات خبرة محاسبية منذ يناير 2024" data-en="years of accounting experience since Jan 2024">years of accounting experience since Jan 2024</small></div>
-    <div><b>3</b><small data-ar="فروع مطاعم أعدّ تقاريرها شهريًا حاليًا" data-en="restaurant branches I report on monthly today">restaurant branches I report on monthly today</small></div>
+    <div><b>3</b><small data-ar="فروع مطاعم أعد تقاريرها شهريا حاليا" data-en="restaurant branches I report on monthly today">restaurant branches I report on monthly today</small></div>
     <div><b>5</b><small data-ar="أدوار محاسبية متدرجة في شركتين" data-en="accounting roles across two companies">accounting roles across two companies</small></div>
-    <div><b>20+</b><small data-ar="شحنة استيراد سنويًا وثّقتها في ODAK" data-en="import shipments a year documented at ODAK">import shipments a year documented at ODAK</small></div>
+    <div><b>20+</b><small data-ar="شحنة استيراد سنويا وثقتها في ODAK" data-en="import shipments a year documented at ODAK">import shipments a year documented at ODAK</small></div>
     <div><b>10</b><small data-ar="أنظمة Excel محاسبية بنيتها وعرضتها هنا" data-en="Excel accounting systems built and shown here">Excel accounting systems built and shown here</small></div>
   </div>
 </div></div>
@@ -1554,12 +1568,12 @@ html:has(body.lock){overflow:hidden}
 <!-- ABOUT -->
 <section id="about"><div class="w">
   <div class="kick" data-ar="نبذة عني" data-en="About me">About me</div>
-  <h2 data-ar="أرقام نظيفة، وفروق مفسَّرة" data-en="Clean numbers, explained differences">Clean numbers, explained differences</h2>
+  <h2 data-ar="أرقام نظيفة، وفروق مفسرة" data-en="Clean numbers, explained differences">Clean numbers, explained differences</h2>
   <div class="about" style="margin-top:36px">
     <div class="rv">
       <div class="read">
         <span data-ar="محاسب بخبرة عملية قرابة <b>3 سنوات منذ يناير 2024</b> في التقارير المالية وإعداد قائمة الدخل (P&amp;L)." data-en="An accountant with <b>nearly 3 years of hands-on experience since January 2024</b> in financial reporting and P&amp;L preparation.">An accountant with <b>nearly 3 years of hands-on experience since January 2024</b> in financial reporting and P&amp;L preparation.</span>
-        <span data-ar="أطابق الإيرادات مع التحصيلات وأتتبع سبب كل فرق حتى يُغلق — لا أكتفي برقم إجمالي." data-en="I reconcile revenue against collections and trace the cause of every variance until it is closed — a total alone is never enough.">I reconcile revenue against collections and trace the cause of every variance until it is closed — a total alone is never enough.</span>
+        <span data-ar="أطابق الإيرادات مع التحصيلات وأتتبع سبب كل فرق حتى يغلق — لا أكتفي برقم إجمالي." data-en="I reconcile revenue against collections and trace the cause of every variance until it is closed — a total alone is never enough.">I reconcile revenue against collections and trace the cause of every variance until it is closed — a total alone is never enough.</span>
         <span data-ar="عملت عبر ERP والخزينة وحسابات العملاء ومستندات الاستيراد، وأبني ملفات Excel بضوابط أقوى وملخصات تلقائية." data-en="I have worked across ERP, treasury, receivables and import documentation, and I build Excel workbooks with stronger controls and automated summaries.">I have worked across ERP, treasury, receivables and import documentation, and I build Excel workbooks with stronger controls and automated summaries.</span>
       </div>
       <div class="facts">
@@ -1570,7 +1584,7 @@ html:has(body.lock){overflow:hidden}
       </div>
     </div>
     <div class="journal rv">
-      <div class="jhead"><b>ACCOUNTING JOURNAL</b><span data-ar="دفتري — قلّب الصفحات" data-en="My ledger — turn the pages">My ledger — turn the pages</span></div>
+      <div class="jhead"><b>ACCOUNTING JOURNAL</b><span data-ar="دفتري — قلب الصفحات" data-en="My ledger — turn the pages">My ledger — turn the pages</span></div>
       <div class="page" id="jpage" aria-live="polite"></div>
       <div class="jctl">
         <button type="button" id="jprev" data-ar="‹ السابق" data-en="‹ Prev">‹ Prev</button>
@@ -1584,8 +1598,8 @@ html:has(body.lock){overflow:hidden}
 <!-- SERVICES -->
 <section id="services"><div class="w">
   <div class="kick" data-ar="خدمات العمل الحر" data-en="Freelance services">Freelance services</div>
-  <h2 data-ar="ثلاث خدمات أتقنها فعلًا" data-en="Three services I genuinely do well">Three services I genuinely do well</h2>
-  <p class="lead" data-ar="لا أعرض عشر خدمات عامة. هذه الثلاث هي صلب عملي اليومي، وأقدّمها كعمل حر جزئي بجانب وظيفتي الحالية، بنطاق وموعد متفق عليهما قبل البدء. اطلب أي خدمة على واتساب ونرتّب التفاصيل معًا." data-en="I don't list ten generic services. These three are the core of my daily work, offered as part-time freelance alongside my full-time job, with scope and deadline agreed before we start. Request any service on WhatsApp and we will arrange the details together.">I don't list ten generic services. These three are the core of my daily work, offered as part-time freelance alongside my full-time job, with scope and deadline agreed before we start. Request any service on WhatsApp and we will arrange the details together.</p>
+  <h2 data-ar="ثلاث خدمات أتقنها فعلا" data-en="Three services I genuinely do well">Three services I genuinely do well</h2>
+  <p class="lead" data-ar="لا أعرض عشر خدمات عامة. هذه الثلاث هي صلب عملي اليومي، وأقدمها كعمل حر جزئي بجانب وظيفتي الحالية، بنطاق وموعد متفق عليهما قبل البدء. اطلب أي خدمة على واتساب ونرتب التفاصيل معا." data-en="I don't list ten generic services. These three are the core of my daily work, offered as part-time freelance alongside my full-time job, with scope and deadline agreed before we start. Request any service on WhatsApp and we will arrange the details together.">I don't list ten generic services. These three are the core of my daily work, offered as part-time freelance alongside my full-time job, with scope and deadline agreed before we start. Request any service on WhatsApp and we will arrange the details together.</p>
 
   <div class="grid3">
     <article class="card rv">
@@ -1598,7 +1612,7 @@ html:has(body.lock){overflow:hidden}
         <li data-ar="تتبع فروق الكاشير وتعويضها ومتابعتها حتى الإغلاق" data-en="Cash differences followed up and compensated until closed">Cash differences followed up and compensated until closed</li>
         <li data-ar="عمولات منصات التوصيل والبوابات، وتحليل المصروفات" data-en="Delivery-platform and gateway commissions, expense analysis">Delivery-platform and gateway commissions, expense analysis</li>
       </ul>
-      <p class="svc-out" data-ar="النتيجة: تعرف ربح كل فرع الحقيقي، وكل فرق تحصيل له سبب ومتابعة حتى يقفل." data-en="Outcome: you know each branch real profit, and every collection difference has a cause followed until closed."><b>Outcome:</b> you know each branch real profit, and every collection difference has a cause followed until closed.</p>
+      <p class="svc-out" data-ar="النتيجة: تعرف ربح كل فرع الحقيقي، وكل فرق تحصيل له سبب ومتابعة حتى يقفل." data-en="Outcome: you know each branch's real profit, and every collection difference has a cause followed until closed."><b>Outcome:</b> you know each branch's real profit, and every collection difference has a cause followed until closed.</p>
       <a class="btn" target="_blank" rel="noopener" href="https://wa.me/201098176651?text=Hello%20Ahmed%2C%20I%20am%20interested%20in%3A%20P%26L%20and%20daily%20sales%20reconciliation" data-ar="اطلب الخدمة على واتساب" data-en="Request on WhatsApp">Request on WhatsApp</a>
     </article>
 
@@ -1609,10 +1623,10 @@ html:has(body.lock){overflow:hidden}
       <ul>
         <li data-ar="ملفات مبنية من الصفر: شيتات مترابطة وملخصات تلقائية" data-en="Workbooks built from scratch: linked sheets, automated summaries">Workbooks built from scratch: linked sheets, automated summaries</li>
         <li data-ar="معادلات عملية واضحة: SUMIFS وXLOOKUP وINDEX/MATCH وPivot" data-en="Clear, practical formulas: SUMIFS, XLOOKUP, INDEX/MATCH, Pivot">Clear, practical formulas: SUMIFS, XLOOKUP, INDEX/MATCH, Pivot</li>
-        <li data-ar="فحوصات وضوابط داخلية تكشف الخطأ والفرق فورًا" data-en="Built-in checks and controls that flag errors and variances instantly">Built-in checks and controls that flag errors and variances instantly</li>
+        <li data-ar="فحوصات وضوابط داخلية تكشف الخطأ والفرق فورا" data-en="Built-in checks and controls that flag errors and variances instantly">Built-in checks and controls that flag errors and variances instantly</li>
         <li data-ar="قوالب شهرية جاهزة للترحيل لشهر جديد بدون إعادة بناء" data-en="Monthly templates ready to roll over without rebuilding">Monthly templates ready to roll over without rebuilding</li>
       </ul>
-      <p class="svc-out" data-ar="النتيجة: ملف واحد تدخل فيه مرة، والملخصات والفحوصات تحدث نفسها كل شهر." data-en="Outcome: one workbook you enter once, with summaries and checks updating themselves every month."><b>Outcome:</b> one workbook you enter once, with summaries and checks updating themselves every month.</p>
+      <p class="svc-out" data-ar="النتيجة: ملف واحد تدخل فيه مرة، والملخصات والفحوصات تحدث نفسها كل شهر." data-en="Outcome: one workbook where you enter data once, with summaries and checks updating themselves every month."><b>Outcome:</b> one workbook where you enter data once, with summaries and checks updating themselves every month.</p>
       <a class="btn" target="_blank" rel="noopener" href="https://wa.me/201098176651?text=Hello%20Ahmed%2C%20I%20am%20interested%20in%3A%20Excel%20accounting%20system%20or%20dashboard" data-ar="اطلب الخدمة على واتساب" data-en="Request on WhatsApp">Request on WhatsApp</a>
     </article>
 
@@ -1623,7 +1637,7 @@ html:has(body.lock){overflow:hidden}
       <ul>
         <li data-ar="تقرير تدفق نقدي يوضح من أين جاء النقد وأين ذهب" data-en="A cash-flow report that shows where cash came from and where it went">A cash-flow report that shows where cash came from and where it went</li>
         <li data-ar="متابعة حركة الخزينة: مقبوضات ومدفوعات وأرصدة" data-en="Treasury tracking: receipts, payments and balances">Treasury tracking: receipts, payments and balances</li>
-        <li data-ar="مطابقة كشف البنك مع الدفاتر وتفسير كل بند معلّق" data-en="Bank statement matched to the books, every open item explained">Bank statement matched to the books, every open item explained</li>
+        <li data-ar="مطابقة كشف البنك مع الدفاتر وتفسير كل بند معلق" data-en="Bank statement matched to the books, every open item explained">Bank statement matched to the books, every open item explained</li>
         <li data-ar="أعمار ديون العملاء (AR Aging) ومتابعة التحصيل" data-en="Receivables aging (AR) and collection follow-up">Receivables aging (AR) and collection follow-up</li>
       </ul>
       <p class="svc-out" data-ar="النتيجة: صورة واضحة للنقد والبنك والعملاء، بلا بنود معلقة بلا تفسير." data-en="Outcome: a clear picture of cash, bank and customers, with no unexplained open items."><b>Outcome:</b> a clear picture of cash, bank and customers, with no unexplained open items.</p>
@@ -1637,16 +1651,16 @@ html:has(body.lock){overflow:hidden}
 <section id="work"><div class="w">
   <div class="kick" data-ar="نماذج عمل" data-en="Portfolio samples">Portfolio samples</div>
   <h2 data-ar="نماذج توضح طريقة شغلي" data-en="Samples that show how I work">Samples that show how I work</h2>
-  <p class="lead" data-ar="دي منتجات وأنظمة حقيقية بنيتها بنفسي وأستخدمها في شغلي — الأرقام المعروضة هنا توضيحية فقط لحماية الخصوصية، وليست أعمال عملاء ولا بيانات أي جهة عمل." data-en="These are real products and systems I built myself and use in my work — the figures shown are illustrative only, to protect privacy; this is not client work and not any employer's data.">These are real products and systems I built myself and use in my work — the figures shown are illustrative only, to protect privacy; this is not client work and not any employer's data.</p>
+  <p class="lead" data-ar="دي أنظمة بنيتها بنفسي — الأرقام المعروضة هنا توضيحية فقط (SAMPLE) لحماية الخصوصية، وليست أعمال عملاء ولا بيانات أي جهة عمل." data-en="These are systems I built myself — the figures shown are illustrative only (SAMPLE), to protect privacy; this is not client work and not any employer's data.">These are systems I built myself — the figures shown are illustrative only (SAMPLE), to protect privacy; this is not client work and not any employer's data.</p>
 
   <div class="samples">
     <article class="sample rv"><h3 data-ar="قائمة دخل شهرية وتحليل مصروفات" data-en="Monthly P&amp;L &amp; Expense Analysis">Monthly P&amp;L &amp; Expense Analysis</h3><p data-ar="إيراد وتكلفة ومصروفات ونسب من المبيعات، مع مقارنة وفروق." data-en="Revenue, cost, expenses and % of sales, with comparison and variance.">Revenue, cost, expenses and % of sales, with comparison and variance.</p></article>
-    <article class="sample rv"><h3 data-ar="مطابقة المبيعات والتحصيلات اليومية" data-en="Daily Sales &amp; Collections Reconciliation">Daily Sales &amp; Collections Reconciliation</h3><p data-ar="كل يوم يُقارن مبيعاته بتحصيله، والأيام ذات الفرق تُعلَّم فورًا." data-en="Each day's sales compared with collections; difference days flagged at once.">Each day's sales compared with collections; difference days flagged at once.</p></article>
-    <article class="sample rv"><h3 data-ar="التدفق النقدي والخزينة ومطابقة البنك" data-en="Cash Flow, Treasury &amp; Bank Reconciliation">Cash Flow, Treasury &amp; Bank Reconciliation</h3><p data-ar="جسر واضح من رصيد أول المدة إلى رصيد آخرها، وبنود معلّقة مفسَّرة." data-en="A clear bridge from opening to closing balance, open items explained.">A clear bridge from opening to closing balance, open items explained.</p></article>
+    <article class="sample rv"><h3 data-ar="مطابقة المبيعات والتحصيلات اليومية" data-en="Daily Sales &amp; Collections Reconciliation">Daily Sales &amp; Collections Reconciliation</h3><p data-ar="كل يوم يقارن مبيعاته بتحصيله، والأيام ذات الفرق تعلم فورا." data-en="Each day's sales compared with collections; difference days flagged at once.">Each day's sales compared with collections; difference days flagged at once.</p></article>
+    <article class="sample rv"><h3 data-ar="التدفق النقدي والخزينة ومطابقة البنك" data-en="Cash Flow, Treasury &amp; Bank Reconciliation">Cash Flow, Treasury &amp; Bank Reconciliation</h3><p data-ar="جسر واضح من رصيد أول المدة إلى رصيد آخرها، وبنود معلقة مفسرة." data-en="A clear bridge from opening to closing balance, open items explained.">A clear bridge from opening to closing balance, open items explained.</p></article>
     <article class="sample rv"><h3 data-ar="حركة المخزون وتحليل الفروق" data-en="Inventory Movement &amp; Variance Analysis">Inventory Movement &amp; Variance Analysis</h3><p data-ar="أول مدة ووارد ومنصرف ورصيد وقيمة وتنبيه حد الطلب." data-en="Opening, in, out, balance, value and reorder alerts.">Opening, in, out, balance, value and reorder alerts.</p></article>
-    <article class="sample rv"><h3 data-ar="نظام محاسبي ولوحة متابعة في Excel" data-en="Excel Accounting System &amp; Dashboard">Excel Accounting System &amp; Dashboard</h3><p data-ar="إدخال مرة واحدة، وملخصات ولوحة متابعة تتحدث تلقائيًا." data-en="Enter once; summaries and dashboard update automatically.">Enter once; summaries and dashboard update automatically.</p></article>
-    <article class="sample rv"><h3 data-ar="مطابقة عمولات منصات التوصيل" data-en="Delivery Platform Commission Reconciliation">Delivery Platform Commission Reconciliation</h3><p data-ar="مبيعات المنصة مقابل العمولة والمستحق والمحوَّل فعليًا." data-en="Platform sales vs commission, amount due and amount actually settled.">Platform sales vs commission, amount due and amount actually settled.</p></article>
-    <article class="sample rv"><h3 data-ar="لوحة التكلفة الأساسية الأسبوعية" data-en="Weekly Prime Cost Dashboard">Weekly Prime Cost Dashboard</h3><p data-ar="تكلفة طعام + أجور كنسبة من المبيعات أسبوعًا بأسبوع." data-en="Food cost + labour as % of sales, week by week.">Food cost + labour as % of sales, week by week.</p></article>
+    <article class="sample rv"><h3 data-ar="نظام محاسبي ولوحة متابعة في Excel" data-en="Excel Accounting System &amp; Dashboard">Excel Accounting System &amp; Dashboard</h3><p data-ar="إدخال مرة واحدة، وملخصات ولوحة متابعة تتحدث تلقائيا." data-en="Enter once; summaries and dashboard update automatically.">Enter once; summaries and dashboard update automatically.</p></article>
+    <article class="sample rv"><h3 data-ar="مطابقة عمولات منصات التوصيل" data-en="Delivery Platform Commission Reconciliation">Delivery Platform Commission Reconciliation</h3><p data-ar="مبيعات المنصة مقابل العمولة والمستحق والمحول فعليا." data-en="Platform sales vs commission, amount due and amount actually settled.">Platform sales vs commission, amount due and amount actually settled.</p></article>
+    <article class="sample rv"><h3 data-ar="لوحة التكلفة الأساسية الأسبوعية" data-en="Weekly Prime Cost Dashboard">Weekly Prime Cost Dashboard</h3><p data-ar="تكلفة طعام + أجور كنسبة من المبيعات أسبوعا بأسبوع." data-en="Food cost + labour as % of sales, week by week.">Food cost + labour as % of sales, week by week.</p></article>
     <article class="sample rv"><h3 data-ar="أعمار مستحقات الموردين ومتابعة السداد" data-en="Supplier Payables Aging &amp; Payment Follow-up">Supplier Payables Aging &amp; Payment Follow-up</h3><p data-ar="مستحق كل مورد وأعماره ومواعيد سداده، من غير مفاجآت في الخزينة." data-en="What each supplier is owed, how old it is and when it falls due — no treasury surprises.">What each supplier is owed, how old it is and when it falls due — no treasury surprises.</p></article>
     <article class="sample rv"><h3 data-ar="تكلفة الشحنة المستوردة حتى المخزن" data-en="Import Shipment Landed Cost">Import Shipment Landed Cost</h3><p data-ar="قيمة الشحنة والجمارك والشحن والمصروفات موزعة على الأصناف حتى تكلفة الوحدة." data-en="Shipment value, customs, freight and charges allocated to items down to unit cost.">Shipment value, customs, freight and charges allocated to items down to unit cost.</p></article>
     <article class="sample rv"><h3 data-ar="حاسبة تكلفة الطبق (Food Cost)" data-en="Dish Cost / Food Cost Calculator">Dish Cost / Food Cost Calculator</h3><p data-ar="مكونات وكميات وأسعار تصل إلى تكلفة الطبق وهامشه." data-en="Ingredients, quantities and prices rolled into dish cost and margin.">Ingredients, quantities and prices rolled into dish cost and margin.</p></article>
@@ -1654,7 +1668,7 @@ html:has(body.lock){overflow:hidden}
 
   <div class="work-cta rv">
     <div>
-      <h3 data-ar="16 ملف Excel جوّه اللابتوب اللي على مكتبي" data-en="16 Excel files inside the laptop on my desk">16 Excel files inside the laptop on my desk</h3>
+      <h3 data-ar="16 ملف Excel جوه اللابتوب اللي على مكتبي" data-en="16 Excel files inside the laptop on my desk">16 Excel files inside the laptop on my desk</h3>
       <p data-ar="مقسمة أربع فئات واضحة: تقارير ومطابقة، خزينة وبنك، مخزون وتكلفة، وأنظمة متكاملة — قائمة دخل ومطابقة مبيعات وتحصيلات وتدفق نقدي ومخزون وميزان مراجعة وأعمار ديون ومستحقات موردين وتكلفة استيراد ورواتب وسلف وغيرها. كل ملف يتفتح على شيت كامل بمعادلاته وفحوصاته." data-en="In four clear groups: reporting &amp; reconciliation, treasury &amp; bank, inventory &amp; cost, and integrated systems — P&amp;L, sales &amp; collections reconciliation, cash flow, inventory, trial balance, receivables and payables aging, import landed cost, payroll &amp; advances and more. Every file opens to a full sheet with its formulas and checks.">In four clear groups: reporting &amp; reconciliation, treasury &amp; bank, inventory &amp; cost, and integrated systems — P&amp;L, sales &amp; collections reconciliation, cash flow, inventory, trial balance, receivables and payables aging, import landed cost, payroll &amp; advances and more. Every file opens to a full sheet with its formulas and checks.</p>
     </div>
   </div>
@@ -1663,19 +1677,19 @@ html:has(body.lock){overflow:hidden}
     <div class="gh-head">
       <div>
         <div class="kick" data-ar="مشاريعي على GitHub" data-en="My GitHub projects">My GitHub projects</div>
-        <h3 data-ar="تطبيقات ويب حية — دوس وجرّب بنفسك" data-en="Live web apps — click and try them yourself">Live web apps — click and try them yourself</h3>
-        <p data-ar="في المقدمة نظام ERP متكامل، وبعده خمسة تطبيقات أبطال من أقوى شغلي: دوس على أي تطبيق يفتح الموقع الحي نفسه على طول وتجرّبه، ولو عايز الكود أو تنزّله وتعدّل عليه هتلاقي رابط المستودع تحته. وكل مشاريعي الباقية موجودة على GitHub في الزرار اللي تحت." data-en="Led by a full ERP system, then five champion apps from my strongest work: click any app and the live site itself opens so you can try it; the repository link under it is there if you want the code to download and edit. Every other project lives on GitHub, through the button below.">Led by a full ERP system, then five champion apps from my strongest work: click any app and the live site itself opens so you can try it; the repository link under it is there if you want the code to download and edit. Every other project lives on GitHub, through the button below.</p>
+        <h3 data-ar="تطبيقات ويب — دوس وجرب بنفسك" data-en="Web apps — click and try them yourself">Web apps — click and try them yourself</h3>
+        <p data-ar="في المقدمة نظام ERP متكامل، وبعده خمسة تطبيقات مختارة من أقوى شغلي: دوس على أي تطبيق يفتح الموقع نفسه على طول وتجربه، ولو عايز الكود أو تنزله وتعدل عليه هتلاقي رابط المستودع تحته. وكل مشاريعي الباقية موجودة على GitHub في الزرار اللي تحت." data-en="Led by a full ERP system, then five selected apps from my strongest work: click any app and the site itself opens so you can try it; the repository link under it is there if you want the code to download and edit. Every other project lives on GitHub, through the button below.">Led by a full ERP system, then five selected apps from my strongest work: click any app and the site itself opens so you can try it; the repository link under it is there if you want the code to download and edit. Every other project lives on GitHub, through the button below.</p>
       </div>
-      <a class="gh-profile" href="https://github.com/ahmedezzat72" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 1.11.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><span data-ar="بروفايل GitHub — ahmedezzat72@" data-en="GitHub profile — @ahmedezzat72">GitHub profile — @ahmedezzat72</span></a>
+      <a class="gh-profile" href="https://github.com/ahmedezzat72" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 1.11.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><span data-ar="بروفايل GitHub — @ahmedezzat72" data-en="GitHub profile — @ahmedezzat72">GitHub profile — @ahmedezzat72</span></a>
     </div>
     <article class="gh-feature rv">
       <div class="feat-tags">
         <span class="feat-tag" data-ar="المشروع الأبرز" data-en="FEATURED PROJECT">FEATURED PROJECT</span>
-        <span class="live-tag">● LIVE APP</span>
+        <span class="live-tag">● WEB APP</span>
         <span class="repo">mizan-erp</span>
       </div>
       <h4><a href="https://ahmedezzat72.github.io/mizan-erp/" target="_blank" rel="noopener" data-ar="ميزان ERP | Mizan ERP" data-en="Mizan ERP | ميزان ERP">Mizan ERP | ميزان ERP</a></h4>
-      <p data-ar="نظام ERP عربي متكامل: محاسبة وقيود وقوائم مالية، مبيعات ومشتريات، مخزون، خزينة وبنك، رواتب وسلف، تقارير وفروع — كل حركة بتترحل لحظيًا وميزان المراجعة فرقه صفر." data-en="A complete Arabic ERP system: accounting, journal entries and financial statements, sales and purchases, inventory, treasury and bank, payroll and advances, reports and branches — every transaction posts instantly and the trial balance difference is zero.">A complete Arabic ERP system: accounting, journal entries and financial statements, sales and purchases, inventory, treasury and bank, payroll and advances, reports and branches — every transaction posts instantly and the trial balance difference is zero.</p>
+      <p data-ar="نظام ERP متكامل بالعربي والإنجليزي: محاسبة وقيود وقوائم مالية، مبيعات ومشتريات، مخزون، خزينة وبنك، رواتب وسلف، تقارير وفروع — كل حركة تترحل فورا وميزان المراجعة فرقه صفر." data-en="A complete ERP system in Arabic and English: accounting, journal entries and financial statements, sales and purchases, inventory, treasury and bank, payroll and advances, reports and branches — every transaction posts instantly and the trial balance difference is zero.">A complete ERP system in Arabic and English: accounting, journal entries and financial statements, sales and purchases, inventory, treasury and bank, payroll and advances, reports and branches — every transaction posts instantly and the trial balance difference is zero.</p>
       <div class="feat-mods">
         <span data-ar="محاسبة وقيود" data-en="Accounting &amp; Journals">Accounting &amp; Journals</span>
         <span data-ar="مبيعات وعملاء" data-en="Sales &amp; Customers">Sales &amp; Customers</span>
@@ -1683,66 +1697,66 @@ html:has(body.lock){overflow:hidden}
         <span data-ar="مخزون" data-en="Inventory">Inventory</span>
         <span data-ar="خزينة وبنك" data-en="Treasury &amp; Bank">Treasury &amp; Bank</span>
         <span data-ar="رواتب وسلف" data-en="Payroll &amp; Advances">Payroll &amp; Advances</span>
-        <span data-ar="اصول ثابتة واهلاك" data-en="Fixed Assets &amp; Depreciation">Fixed Assets &amp; Depreciation</span>
+        <span data-ar="أصول ثابتة وإهلاك" data-en="Fixed Assets &amp; Depreciation">Fixed Assets &amp; Depreciation</span>
         <span data-ar="موازنة مقابل فعلي وتوزيع سنوي" data-en="Budget vs Actual &amp; Annual Phasing">Budget vs Actual &amp; Annual Phasing</span>
         <span data-ar="قيود متكررة واعتماد" data-en="Recurring Journals &amp; Approval">Recurring Journals &amp; Approval</span>
-        <span data-ar="عملات اجنبية وفروق عملة" data-en="Multi-Currency &amp; FX Differences">Multi-Currency &amp; FX Differences</span>
-        <span data-ar="قوائم وموازنات الابعاد وتفاصيل القيود" data-en="Dimension P&amp;L, Budgets &amp; Journal Drill-Down">Dimension P&amp;L, Budgets &amp; Journal Drill-Down</span>
+        <span data-ar="عملات أجنبية وفروق عملة" data-en="Multi-Currency &amp; FX Differences">Multi-Currency &amp; FX Differences</span>
+        <span data-ar="قوائم وموازنات الأبعاد وتفاصيل القيود" data-en="Dimension P&amp;L, Budgets &amp; Journal Drill-Down">Dimension P&amp;L, Budgets &amp; Journal Drill-Down</span>
         <span data-ar="تقارير وفروع" data-en="Reports &amp; Branches">Reports &amp; Branches</span>
       </div>
       <div class="gh-actions">
-        <a class="live-link" href="https://ahmedezzat72.github.io/mizan-erp/" target="_blank" rel="noopener" data-ar="افتح ميزان ERP الحي ↗" data-en="Open Mizan ERP live ↗">Open Mizan ERP live ↗</a>
+        <a class="live-link" href="https://ahmedezzat72.github.io/mizan-erp/" target="_blank" rel="noopener" data-ar="افتح ميزان ERP ↗" data-en="Open Mizan ERP ↗">Open Mizan ERP ↗</a>
         <a class="repo-link" href="https://github.com/ahmedezzat72/mizan-erp" target="_blank" rel="noopener" data-ar="المستودع على GitHub" data-en="Repository on GitHub">Repository on GitHub</a>
       </div>
     </article>
     <div class="gh-grid">
       <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
+        <span class="live-tag">● WEB APP</span>
         <span class="repo">restaurant-multi-branch-finance-erp</span>
         <h4><a href="https://ahmedezzat72.github.io/restaurant-multi-branch-finance-erp/" target="_blank" rel="noopener" data-ar="مالية مطاعم متعددة الفروع" data-en="Restaurant Multi-Branch Finance">Restaurant Multi-Branch Finance</a></h4>
-        <p data-ar="مبيعات وتحصيلات يومية وعمولات وقائمة دخل لكل فرع وللمجموعة، مع بطاقة اداء اسبوعية وتنبيهات فروق." data-en="Daily sales vs collections, commissions and P&amp;L per branch and combined, with a weekly branch scorecard and variance alerts.">Daily sales vs collections, commissions and P&amp;L per branch and combined, with a weekly branch scorecard and variance alerts.</p>
+        <p data-ar="مبيعات وتحصيلات يومية وعمولات وقائمة دخل لكل فرع وللمجموعة، مع بطاقة أداء أسبوعية وتنبيهات فروق." data-en="Daily sales vs collections, commissions and P&amp;L per branch and combined, with a weekly branch scorecard and variance alerts.">Daily sales vs collections, commissions and P&amp;L per branch and combined, with a weekly branch scorecard and variance alerts.</p>
         <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/restaurant-multi-branch-finance-erp/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
+          <a class="live-link" href="https://ahmedezzat72.github.io/restaurant-multi-branch-finance-erp/" target="_blank" rel="noopener" data-ar="افتح التطبيق ↗" data-en="Open the app ↗">Open the app ↗</a>
           <a class="repo-link" href="https://github.com/ahmedezzat72/restaurant-multi-branch-finance-erp" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
         </div>
       </article>
       <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
+        <span class="live-tag">● WEB APP</span>
         <span class="repo">trading-inventory-erp</span>
         <h4><a href="https://ahmedezzat72.github.io/trading-inventory-erp/" target="_blank" rel="noopener" data-ar="نظام تجارة ومخزون" data-en="Trading & Inventory ERP">Trading & Inventory ERP</a></h4>
         <p data-ar="مبيعات ومشتريات ومخزون في نظام واحد مترابط." data-en="Sales, purchases and stock in one linked system.">Sales, purchases and stock in one linked system.</p>
         <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/trading-inventory-erp/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
+          <a class="live-link" href="https://ahmedezzat72.github.io/trading-inventory-erp/" target="_blank" rel="noopener" data-ar="افتح التطبيق ↗" data-en="Open the app ↗">Open the app ↗</a>
           <a class="repo-link" href="https://github.com/ahmedezzat72/trading-inventory-erp" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
         </div>
       </article>
       <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
+        <span class="live-tag">● WEB APP</span>
         <span class="repo">payroll-advances-control</span>
         <h4><a href="https://ahmedezzat72.github.io/payroll-advances-control/" target="_blank" rel="noopener" data-ar="الرواتب والسلف" data-en="Payroll & Advances">Payroll & Advances</a></h4>
         <p data-ar="رواتب وسلف واستقطاعات تحت السيطرة." data-en="Salaries, advances and deductions under control.">Salaries, advances and deductions under control.</p>
         <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/payroll-advances-control/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
+          <a class="live-link" href="https://ahmedezzat72.github.io/payroll-advances-control/" target="_blank" rel="noopener" data-ar="افتح التطبيق ↗" data-en="Open the app ↗">Open the app ↗</a>
           <a class="repo-link" href="https://github.com/ahmedezzat72/payroll-advances-control" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
         </div>
       </article>
       <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
+        <span class="live-tag">● WEB APP</span>
         <span class="repo">supplier-payables-aging-tracker</span>
         <h4><a href="https://ahmedezzat72.github.io/supplier-payables-aging-tracker/" target="_blank" rel="noopener" data-ar="أعمار مستحقات الموردين" data-en="Supplier Payables Aging">Supplier Payables Aging</a></h4>
         <p data-ar="مستحقات الموردين وخطة سداد 7 أيام والحجز ومطابقة الكشف." data-en="Supplier payables with a 7-day payment run, holds and statement matching.">Supplier payables with a 7-day payment run, holds and statement matching.</p>
         <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/supplier-payables-aging-tracker/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
+          <a class="live-link" href="https://ahmedezzat72.github.io/supplier-payables-aging-tracker/" target="_blank" rel="noopener" data-ar="افتح التطبيق ↗" data-en="Open the app ↗">Open the app ↗</a>
           <a class="repo-link" href="https://github.com/ahmedezzat72/supplier-payables-aging-tracker" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
         </div>
       </article>
       <article class="gh-card rv">
-        <span class="live-tag">● LIVE APP</span>
+        <span class="live-tag">● WEB APP</span>
         <span class="repo">cheque-register-control</span>
         <h4><a href="https://ahmedezzat72.github.io/cheque-register-control/" target="_blank" rel="noopener" data-ar="سجل الشيكات والرقابة عليها" data-en="Cheque Register Control">Cheque Register Control</a></h4>
-        <p data-ar="شيكات واردة وصادرة وآجلة، توقع مقاصة بنكية واعمار متابعة المرتجع واستبداله." data-en="Received, issued and post-dated cheques, clearing forecast and returned-cheque follow-up aging.">Received, issued and post-dated cheques, clearing forecast and returned-cheque follow-up aging.</p>
+        <p data-ar="شيكات واردة وصادرة وآجلة، توقع مقاصة بنكية وأعمار متابعة المرتجع واستبداله." data-en="Received, issued and post-dated cheques, clearing forecast and returned-cheque follow-up aging.">Received, issued and post-dated cheques, clearing forecast and returned-cheque follow-up aging.</p>
         <div class="gh-actions">
-          <a class="live-link" href="https://ahmedezzat72.github.io/cheque-register-control/" target="_blank" rel="noopener" data-ar="افتح التطبيق الحي ↗" data-en="Open the live app ↗">Open the live app ↗</a>
+          <a class="live-link" href="https://ahmedezzat72.github.io/cheque-register-control/" target="_blank" rel="noopener" data-ar="افتح التطبيق ↗" data-en="Open the app ↗">Open the app ↗</a>
           <a class="repo-link" href="https://github.com/ahmedezzat72/cheque-register-control" target="_blank" rel="noopener" data-ar="المستودع — تنزيل وتعديل" data-en="Repository — download &amp; edit">Repository — download &amp; edit</a>
         </div>
       </article>
@@ -1760,7 +1774,7 @@ html:has(body.lock){overflow:hidden}
 <section id="examples"><div class="w">
   <div class="kick" data-ar="من الشيتات نفسها" data-en="From the sheets themselves">From the sheets themselves</div>
   <h2 data-ar="شيتات من شغلي" data-en="Sheets from my work">Sheets from my work</h2>
-  <p class="lead" data-ar="ثلاثة شيتات من شغلي اليومي، بالجنيه، توضح الشكل وطريقة الحساب والفحوصات المدمجة." data-en="Three sheets from my daily work, in EGP, showing the format, the method and the built-in checks.">Three sheets from my daily work, in EGP, showing the format, the method and the built-in checks.</p>
+  <p class="lead" data-ar="ثلاثة شيتات بأسلوب شغلي اليومي وبأرقام توضيحية (SAMPLE) بالجنيه، توضح الشكل وطريقة الحساب والفحوصات المدمجة." data-en="Three sheets in the style of my daily work, with illustrative figures (SAMPLE) in EGP, showing the format, the method and the built-in checks.">Three sheets in the style of my daily work, with illustrative figures (SAMPLE) in EGP, showing the format, the method and the built-in checks.</p>
   <div class="ba">
     <article class="before rv"><h3 data-ar="قبل: أرقام متفرقة" data-en="Before: scattered numbers">Before: scattered numbers</h3>
       <ul>
@@ -1768,9 +1782,9 @@ html:has(body.lock){overflow:hidden}
         <li data-ar="الربح بيظهر آخر الشهر كمفاجأة، من غير نسب ولا مقارنة" data-en="Profit shows up at month-end as a surprise, with no ratios or comparison">Profit shows up at month-end as a surprise, with no ratios or comparison</li>
         <li data-ar="كل شهر الملف بيتبني من الأول" data-en="The file is rebuilt from scratch every month">The file is rebuilt from scratch every month</li>
       </ul></article>
-    <article class="after rv"><h3 data-ar="بعد: تقرير واحد مُطابَق" data-en="After: one reconciled report">After: one reconciled report</h3>
+    <article class="after rv"><h3 data-ar="بعد: تقرير واحد مطابق" data-en="After: one reconciled report">After: one reconciled report</h3>
       <ul>
-        <li data-ar="كل يوم مبيعاته قصاد تحصيله، وأي فرق معلَّم ومتابَع لحد ما يتقفل" data-en="Every day's sales against its collections; any difference flagged and followed until closed">Every day's sales against its collections; any difference flagged and followed until closed</li>
+        <li data-ar="كل يوم مبيعاته قصاد تحصيله، وأي فرق معلم ومتابع لحد ما يتقفل" data-en="Every day's sales against its collections; any difference flagged and followed until closed">Every day's sales against its collections; any difference flagged and followed until closed</li>
         <li data-ar="قائمة دخل بنسب من المبيعات ومقارنة بالموازنة والشهر اللي فات" data-en="A P&amp;L with % of sales and comparison to budget and last month">A P&amp;L with % of sales and comparison to budget and last month</li>
         <li data-ar="قالب شهري جاهز: امسح الإدخال وابدأ الشهر الجديد" data-en="A monthly template: clear the inputs and start the new month">A monthly template: clear the inputs and start the new month</li>
       </ul></article>
@@ -1789,7 +1803,7 @@ html:has(body.lock){overflow:hidden}
         <tr><td data-ar="مصروفات أخرى" data-en="Other expenses">Other expenses</td><td>26,400</td><td>3.8%</td></tr>
         <tr class="tot"><td data-ar="صافي الربح" data-en="Net profit">Net profit</td><td>146,750</td><td>20.9%</td></tr>
       </table>
-      <p data-ar="كل بند كنسبة من المبيعات، مع مقارنة بالموازنة وفروق مفسَّرة في الشيت الكامل." data-en="Every line as % of sales, with budget comparison and explained variances in the full sheet.">Every line as % of sales, with budget comparison and explained variances in the full sheet.</p>
+      <p data-ar="كل بند كنسبة من المبيعات، مع مقارنة بالموازنة وفروق مفسرة في الشيت الكامل." data-en="Every line as % of sales, with budget comparison and explained variances in the full sheet.">Every line as % of sales, with budget comparison and explained variances in the full sheet.</p>
     <div class="excheck"><span>✓ P&amp;L ties to collections</span><span>Check = 0</span>
       <span class="handnote" data-ar="كل فرق له تفسير مكتوب" data-en="every variance explained">every variance explained</span></div>
     </article>
@@ -1805,7 +1819,7 @@ html:has(body.lock){overflow:hidden}
         <tr><td data-ar="يوم 19" data-en="Day 19">Day 19</td><td>19,850</td><td>19,550</td><td class="bad">(300)</td></tr>
         <tr class="tot"><td data-ar="إجمالي الشهر" data-en="Month total">Month total</td><td>701,000</td><td>700,100</td><td>(900)</td></tr>
       </table>
-      <p data-ar="الأيام ذات الفرق تُعلَّم فورًا وتُتابَع مع الكاشير حتى تُعوَّض وتُغلق." data-en="Difference days are flagged at once and followed with the cashier until compensated and closed.">Difference days are flagged at once and followed with the cashier until compensated and closed.</p>
+      <p data-ar="الأيام ذات الفرق تعلم فورا وتتابع مع الكاشير حتى تعوض وتغلق." data-en="Difference days are flagged at once and followed with the cashier until compensated and closed.">Difference days are flagged at once and followed with the cashier until compensated and closed.</p>
     <div class="excheck"><span>✓ 4 variance days flagged</span><span>Check = 0</span>
       <span class="handnote" data-ar="اليوم اللي فيه فرق بيتلحق بدري" data-en="caught early, closed fast">caught early, closed fast</span></div>
     </article>
@@ -1820,7 +1834,7 @@ html:has(body.lock){overflow:hidden}
         <tr><td data-ar="أسبوع 4" data-en="Week 4">Week 4</td><td>68,400</td><td>48,200</td><td>65.8%</td></tr>
         <tr class="tot"><td data-ar="الشهر" data-en="Month">Month</td><td>270,650</td><td>190,600</td><td>65.8%</td></tr>
       </table>
-      <p data-ar="تكلفة الطعام + الأجور كنسبة من المبيعات أسبوعًا بأسبوع، عشان الانحراف يتلحق بدري." data-en="Food cost + labour as % of sales, week by week, so drift is caught early.">Food cost + labour as % of sales, week by week, so drift is caught early.</p>
+      <p data-ar="تكلفة الطعام + الأجور كنسبة من المبيعات أسبوعا بأسبوع، عشان الانحراف يتلحق بدري." data-en="Food cost + labour as % of sales, week by week, so drift is caught early.">Food cost + labour as % of sales, week by week, so drift is caught early.</p>
     <div class="excheck"><span>✓ Weekly prime-cost watch</span><span>Check = 0</span>
       <span class="handnote" data-ar="الأسبوع ده محتاج وقفة!" data-en="watch this week!">watch this week!</span></div>
     </article>
@@ -1831,7 +1845,7 @@ html:has(body.lock){overflow:hidden}
 <section id="systems"><div class="w">
   <div class="kick" data-ar="أنظمة Excel جاهزة للتخصيص" data-en="Ready Excel systems, customised for you">Ready Excel systems, customised for you</div>
   <h2 data-ar="أفضل أنظمة Excel بنيتها" data-en="The best Excel systems I have built">The best Excel systems I have built</h2>
-  <p class="lead" data-ar="عشرة أنظمة مختارة من مكتبة أنظمة بنيتها في Excel — أخصّص أي نظام منها على فروعك وحساباتك وطريقة إدخالك، ضمن خدماتي الثلاث." data-en="Ten selected systems from an Excel library I built — I customise any of them to your branches, accounts and data-entry routine, within my three services.">Ten selected systems from an Excel library I built — I customise any of them to your branches, accounts and data-entry routine, within my three services.</p>
+  <p class="lead" data-ar="عشرة أنظمة مختارة من مكتبة أنظمة بنيتها في Excel — أخصص أي نظام منها على فروعك وحساباتك وطريقة إدخالك، ضمن خدماتي الثلاث." data-en="Ten selected systems from an Excel library I built — I customise any of them for your branches, accounts and data-entry routine, within my three services.">Ten selected systems from an Excel library I built — I customise any of them for your branches, accounts and data-entry routine, within my three services.</p>
 
   <div class="sysgroup fb">
     <h3 data-ar="تقارير ومطابقة وتكلفة" data-en="Reporting, reconciliation &amp; cost">Reporting, reconciliation &amp; cost</h3>
@@ -1850,7 +1864,7 @@ html:has(body.lock){overflow:hidden}
       <span class="tie" data-ar="خدمة 2 · أنظمة Excel" data-en="Service 2 · Excel systems">Service 2 · Excel systems</span></article>
     <article class="sys"><div class="top"><span class="no">04</span></div>
       <h4>Labor &amp; Prime Cost Optimization</h4><span class="ar">تحسين الأجور والتكلفة الأساسية</span>
-      <p data-ar="تكلفة الطعام والأجور معًا كنسبة من المبيعات، لضبط التكلفة الأساسية أسبوعًا بأسبوع." data-en="Food cost and labour together as % of sales, keeping prime cost under weekly control.">Food cost and labour together as % of sales, keeping prime cost under weekly control.</p>
+      <p data-ar="تكلفة الطعام والأجور معا كنسبة من المبيعات، لضبط التكلفة الأساسية أسبوعا بأسبوع." data-en="Food cost and labour together as % of sales, keeping prime cost under weekly control.">Food cost and labour together as % of sales, keeping prime cost under weekly control.</p>
       <span class="tie" data-ar="خدمة 1 · قائمة دخل ومطابقة" data-en="Service 1 · P&amp;L &amp; reconciliation">Service 1 · P&amp;L &amp; reconciliation</span></article>
     <article class="sys"><div class="top"><span class="no">05</span></div>
       <h4>Company Break-even, Cash &amp; P&amp;L</h4><span class="ar">نقطة التعادل والنقد وقائمة الدخل</span>
@@ -1858,7 +1872,7 @@ html:has(body.lock){overflow:hidden}
       <span class="tie" data-ar="خدمة 1 · قائمة دخل ومطابقة" data-en="Service 1 · P&amp;L &amp; reconciliation">Service 1 · P&amp;L &amp; reconciliation</span></article>
     <article class="sys"><div class="top"><span class="no">06</span></div>
       <h4>Daily Sales, Cashier &amp; Delivery Platform Reconciliation</h4><span class="ar">مطابقة المبيعات والكاشير ومنصات التوصيل</span>
-      <p data-ar="مطابقة يومية للمبيعات مع النقدي والبطاقات ومنصات التوصيل، وفروق كاشير معلَّمة ومتابَعة حتى الإغلاق." data-en="Daily sales matched to cash, cards and delivery platforms, with cashier variances flagged and followed to closure.">Daily sales matched to cash, cards and delivery platforms, with cashier variances flagged and followed to closure.</p>
+      <p data-ar="مطابقة يومية للمبيعات مع النقدي والبطاقات ومنصات التوصيل، وفروق كاشير معلمة ومتابعة حتى الإغلاق." data-en="Daily sales matched to cash, cards and delivery platforms, with cashier variances flagged and followed to closure.">Daily sales matched to cash, cards and delivery platforms, with cashier variances flagged and followed to closure.</p>
       <span class="tie" data-ar="خدمة 1 · قائمة دخل ومطابقة" data-en="Service 1 · P&amp;L &amp; reconciliation">Service 1 · P&amp;L &amp; reconciliation</span></article>
     </div>
   </div>
@@ -1872,7 +1886,7 @@ html:has(body.lock){overflow:hidden}
       <span class="tie" data-ar="خدمة 2 · أنظمة Excel" data-en="Service 2 · Excel systems">Service 2 · Excel systems</span></article>
     <article class="sys"><div class="top"><span class="no">08</span></div>
       <h4>Treasury &amp; Cash Flow (IAS 7)</h4><span class="ar">الخزينة والتدفق النقدي</span>
-      <p data-ar="حركة خزينة وتدفق نقدي مصنّف تشغيل واستثمار وتمويل، من رصيد أول المدة لآخرها." data-en="Treasury movement and cash flow classified operating, investing and financing, opening to closing balance.">Treasury movement and cash flow classified operating, investing and financing, opening to closing balance.</p>
+      <p data-ar="حركة خزينة وتدفق نقدي مصنف تشغيل واستثمار وتمويل، من رصيد أول المدة لآخرها." data-en="Treasury movement and cash flow classified operating, investing and financing, opening to closing balance.">Treasury movement and cash flow classified operating, investing and financing, opening to closing balance.</p>
       <span class="tie" data-ar="خدمة 3 · خزينة وبنك" data-en="Service 3 · Treasury &amp; bank">Service 3 · Treasury &amp; bank</span></article>
     <article class="sys"><div class="top"><span class="no">09</span></div>
       <h4>Inventory EOQ / ABC &amp; Slow-Moving</h4><span class="ar">المخزون: كمية الطلب وABC والراكد</span>
@@ -1880,14 +1894,14 @@ html:has(body.lock){overflow:hidden}
       <span class="tie" data-ar="خدمة 2 · أنظمة Excel" data-en="Service 2 · Excel systems">Service 2 · Excel systems</span></article>
     <article class="sys"><div class="top"><span class="no">10</span></div>
       <h4>Egypt ETA E-Invoicing, Tax &amp; Month-End Closing Checklist</h4><span class="ar">الفواتير الإلكترونية والضرائب وقائمة إقفال الشهر</span>
-      <p data-ar="قائمة تجهيز ومتابعة: بيانات الفواتير الإلكترونية ETA والضرائب وخطوات إقفال الشهر — بمستوى إعداد ومتابعة للمكتب الخارجي." data-en="A preparation and follow-up checklist: ETA e-invoice data, tax items and month-end steps — preparation level for the external office.">A preparation and follow-up checklist: ETA e-invoice data, tax items and month-end steps — preparation level for the external office.</p>
+      <p data-ar="قائمة تجهيز ومتابعة: بيانات الفواتير الإلكترونية ETA والضرائب وخطوات إقفال الشهر — بمستوى إعداد ومتابعة للمكتب الخارجي." data-en="A preparation and follow-up checklist: ETA e-invoice data, tax items and month-end steps — prepared for the external office to file.">A preparation and follow-up checklist: ETA e-invoice data, tax items and month-end steps — prepared for the external office to file.</p>
       <span class="tie" data-ar="خدمة 2 · أنظمة Excel" data-en="Service 2 · Excel systems">Service 2 · Excel systems</span></article>
     </div>
   </div>
 
   <div class="syscta">
     <p><b data-ar="عجبك نظام منهم؟" data-en="Like one of these systems?">Like one of these systems?</b>
-    <span data-ar="ابعت لي اسمه على واتساب، وأقولك إزاي يتخصّص على شغلك، ونتفق على النطاق والموعد قبل البدء." data-en="Send me its name on WhatsApp and I'll tell you how it adapts to your business; we agree scope and deadline before starting.">Send me its name on WhatsApp and I'll tell you how it adapts to your business; we agree scope and deadline before starting.</span></p>
+    <span data-ar="ابعت لي اسمه على واتساب، وأقولك إزاي يتخصص على شغلك، ونتفق على النطاق والموعد قبل البدء." data-en="Send me its name on WhatsApp and I'll tell you how it adapts to your business; we agree scope and deadline before starting.">Send me its name on WhatsApp and I'll tell you how it adapts to your business; we agree scope and deadline before starting.</span></p>
     <a class="btn clay" target="_blank" rel="noopener" href="https://wa.me/201098176651?text=Hello%20Ahmed%2C%20I%20am%20interested%20in%20one%20of%20your%20Excel%20systems" data-ar="اطلب تخصيص نظام" data-en="Request a customised system">Request a customised system</a>
   </div>
 
@@ -1895,7 +1909,7 @@ html:has(body.lock){overflow:hidden}
     <div class="libnum"><b>269</b><span data-ar="قالب Excel عربي" data-en="Arabic Excel templates">Arabic Excel templates</span></div>
     <div class="libbody">
       <h3 data-ar="مكتبة قوالب Excel" data-en="Excel template library">Excel template library</h3>
-      <p data-ar="مكتبة قوالب محاسبية عربية — 269 ملفًا جاهزًا للإدخال بالعربي، بمعادلات وفحوصات مطابقة، تغطي شغل المحاسب اليومي من القيد حتى القوائم المالية." data-en="An Arabic accounting template library — 269 ready-to-use Arabic workbooks with formulas and reconciliation checks, covering the accountant's daily work from journal entry to financial statements.">An Arabic accounting template library — 269 ready-to-use Arabic workbooks with formulas and reconciliation checks, covering the accountant's daily work from journal entry to financial statements.</p>
+      <p data-ar="مكتبة قوالب محاسبية عربية — 269 ملفا جاهزا للإدخال بالعربي، بمعادلات وفحوصات مطابقة، تغطي شغل المحاسب اليومي من القيد حتى القوائم المالية." data-en="An Arabic accounting template library — 269 ready-to-use Arabic workbooks with formulas and reconciliation checks, covering the accountant's daily work from journal entry to financial statements.">An Arabic accounting template library — 269 ready-to-use Arabic workbooks with formulas and reconciliation checks, covering the accountant's daily work from journal entry to financial statements.</p>
       <p class="liblabel" data-ar="أمثلة من القوالب:" data-en="Examples from the library:">Examples from the library:</p>
       <div class="libchips">
         <span data-ar="قائمة دخل شهرية" data-en="Monthly P&amp;L">Monthly P&amp;L</span>
@@ -1925,8 +1939,8 @@ html:has(body.lock){overflow:hidden}
       <h3 data-ar="محاسب — تقارير مالية ومطابقة إيرادات" data-en="Accountant — Financial Reporting &amp; Revenue Reconciliation">Accountant — Financial Reporting &amp; Revenue Reconciliation</h3>
       <div class="co">Ampersand Eatery &amp; City Garden / Dumbo — <span data-ar="3 فروع" data-en="3 branches">3 branches</span></div>
       <ul>
-        <li data-ar="تقارير شهرية وسنة حتى تاريخه: قائمة دخل وإيرادات وتدفق نقدي وخزينة ومصروفات، لكل فرع على حدة، وتقارير نهاية الشهر جاهزة بآخر يوم" data-en="Monthly &amp; YTD reports: P&amp;L, revenue, cash flow, treasury and expenses per branch, with month-end reporting ready by the last day">Monthly &amp; YTD reports: P&amp;L, revenue, cash flow, treasury and expenses per branch, with month-end reporting ready by the last day</li>
-        <li data-ar="مطابقة المبيعات اليومية مع النقدي والبطاقات وPaymob / Mobycash ومنصات التوصيل، وفروق الكاشير تُتابَع وتُعوَّض في اليوم التالي" data-en="Daily sales reconciled against cash, cards, Paymob / Mobycash and delivery platforms; cash differences followed up and compensated next day">Daily sales reconciled against cash, cards, Paymob / Mobycash and delivery platforms; cash differences followed up and compensated next day</li>
+        <li data-ar="تقارير شهرية وسنة حتى تاريخه: قائمة دخل وإيرادات وتدفق نقدي وخزينة ومصروفات، لكل فرع على حدة، وتقارير نهاية الشهر معدة للإقفال" data-en="Monthly &amp; YTD reports: P&amp;L, revenue, cash flow, treasury and expenses per branch, with month-end reports prepared for closing">Monthly &amp; YTD reports: P&amp;L, revenue, cash flow, treasury and expenses per branch, with month-end reports prepared for closing</li>
+        <li data-ar="مطابقة المبيعات اليومية مع النقدي والبطاقات وPaymob / Mobycash ومنصات التوصيل، وفروق الكاشير تتابع وتعوض في اليوم التالي" data-en="Daily sales reconciled against cash, cards, Paymob / Mobycash and delivery platforms; cash differences followed up and compensated next day">Daily sales reconciled against cash, cards, Paymob / Mobycash and delivery platforms; cash differences followed up and compensated next day</li>
         <li data-ar="ملفات ولوحات Excel للتقارير مع فحوصات مطابقة، وعمولات البوابات والبنك" data-en="Excel reporting workbooks and dashboards with reconciliation checks; gateway and bank commissions">Excel reporting workbooks and dashboards with reconciliation checks; gateway and bank commissions</li>
         <li data-ar="السلف والخصومات حتى كشف المرتبات، وجرد المخزون مع أمين المخزن" data-en="Advances and deductions into payroll; inventory counts with the storekeeper">Advances and deductions into payroll; inventory counts with the storekeeper</li>
       </ul>
@@ -1948,7 +1962,7 @@ html:has(body.lock){overflow:hidden}
       <div class="co">ODAK Technology Trade — Data Link ERP</div>
       <ul>
         <li data-ar="قيود وفواتير على Data Link ERP ومطابقة أرصدة العملاء والموردين" data-en="Journals and invoices on Data Link ERP; customer and supplier balance matching">Journals and invoices on Data Link ERP; customer and supplier balance matching</li>
-        <li data-ar="مستندات استيراد 2–4 شحنات شهريًا (أكثر من 20 سنويًا): نموذج 4، SWIFT، بوالص شحن، شهادات منشأ" data-en="Import documentation, 2–4 shipments/month (20+/year): Form 4, SWIFT, bills of lading, certificates of origin">Import documentation, 2–4 shipments/month (20+/year): Form 4, SWIFT, bills of lading, certificates of origin</li>
+        <li data-ar="مستندات استيراد 2–4 شحنات شهريا (أكثر من 20 سنويا): نموذج 4، SWIFT، بوالص شحن، شهادات منشأ" data-en="Import documentation, 2–4 shipments/month (20+/year): Form 4, SWIFT, bills of lading, certificates of origin">Import documentation, 2–4 shipments/month (20+/year): Form 4, SWIFT, bills of lading, certificates of origin</li>
         <li data-ar="إعداد بيانات ضريبة القيمة المضافة ورفع الفواتير الإلكترونية (ETA) للمكتب المحاسبي الخارجي" data-en="VAT data preparation and ETA e-invoice uploads for the external accounting office">VAT data preparation and ETA e-invoice uploads for the external accounting office</li>
       </ul>
     </div></article>
@@ -1959,7 +1973,7 @@ html:has(body.lock){overflow:hidden}
       <div class="co">ODAK Technology Trade</div>
       <ul>
         <li data-ar="خزينة يومية وإيداعات بنكية وشيكات ومتابعة حركة النقد" data-en="Daily treasury, bank deposits, cheques and cash movement tracking">Daily treasury, bank deposits, cheques and cash movement tracking</li>
-        <li data-ar="أعمار ديون العملاء ومتابعة التحصيل بشروط: عند الاستلام و14/20/25/30/45 يومًا" data-en="Receivables aging and collection follow-up on terms: on delivery and 14/20/25/30/45 days">Receivables aging and collection follow-up on terms: on delivery and 14/20/25/30/45 days</li>
+        <li data-ar="أعمار ديون العملاء ومتابعة التحصيل بشروط: عند الاستلام و14/20/25/30/45 يوما" data-en="Receivables aging and collection follow-up on terms: on delivery and 14/20/25/30/45 days">Receivables aging and collection follow-up on terms: on delivery and 14/20/25/30/45 days</li>
       </ul>
     </div></article>
 
@@ -1969,7 +1983,7 @@ html:has(body.lock){overflow:hidden}
       <div class="co">ODAK Technology Trade</div>
       <ul>
         <li data-ar="معاملات مخزون ونقدية على ERP ومراجعة أخطاء الفواتير والترحيل" data-en="Inventory and cash transactions on ERP; invoice and posting error review">Inventory and cash transactions on ERP; invoice and posting error review</li>
-        <li data-ar="حيث بدأت: تعلّم ذاتي وتدرج حتى الاحتفاظ بي بدوام جزئي لاحقًا" data-en="Where it started: self-taught, progressing until retained part-time later on">Where it started: self-taught, progressing until retained part-time later on</li>
+        <li data-ar="حيث بدأت: تعلم ذاتي وتدرج حتى الاحتفاظ بي بدوام جزئي لاحقا" data-en="Where it started: self-taught at first, then kept on part-time">Where it started: self-taught at first, then kept on part-time</li>
       </ul>
     </div></article>
   </div>
@@ -1978,7 +1992,7 @@ html:has(body.lock){overflow:hidden}
 <!-- SKILLS -->
 <section id="skills"><div class="w">
   <div class="kick" data-ar="المهارات والأدوات" data-en="Skills &amp; tools">Skills &amp; tools</div>
-  <h2 data-ar="ما أستخدمه كل يوم فعلًا" data-en="What I actually use every day">What I actually use every day</h2>
+  <h2 data-ar="ما أستخدمه كل يوم فعلا" data-en="What I actually use every day">What I actually use every day</h2>
   <p class="lead" data-ar="Microsoft Excel في المقدمة: تقارير مالية وقائمة دخل ومطابقة إيرادات ولوحات متابعة وخزينة وحسابات عملاء." data-en="Microsoft Excel first: financial reporting, P&amp;L, revenue reconciliation, dashboards, treasury and receivables.">Microsoft Excel first: financial reporting, P&amp;L, revenue reconciliation, dashboards, treasury and receivables.</p>
   <div class="skills">
     <div class="skill rv"><h3 data-ar="أنظمة Excel" data-en="Excel systems">Excel systems</h3>
@@ -2018,7 +2032,7 @@ html:has(body.lock){overflow:hidden}
       </div></div>
   </div>
   <p class="honest rv"><b data-ar="بصراحة:" data-en="Honestly:">Honestly:</b>
-    <span data-ar="أداتي الأساسية هي Microsoft Excel، وبها أبني التقارير والمطابقات ولوحات المتابعة. في الضرائب أُعدّ البيانات وأرفع الفواتير الإلكترونية للمكتب الخارجي — لا أقدّم نفسي كخبير ضرائب، ولا أدّعي أنظمة لم أعمل عليها فعليًا." data-en="My main tool is Microsoft Excel — reports, reconciliations and dashboards are built in it. On tax, I prepare the data and upload e-invoices for the external office — I don't present myself as a tax specialist, and I don't claim systems I haven't actually worked on.">My main tool is Microsoft Excel — reports, reconciliations and dashboards are built in it. On tax, I prepare the data and upload e-invoices for the external office — I don't present myself as a tax specialist, and I don't claim systems I haven't actually worked on.</span></p>
+    <span data-ar="أداتي الأساسية هي Microsoft Excel، وبها أبني التقارير والمطابقات ولوحات المتابعة. في الضرائب أعد البيانات وأرفع الفواتير الإلكترونية للمكتب الخارجي — لا أقدم نفسي كخبير ضرائب، ولا أدعي أنظمة لم أعمل عليها فعليا." data-en="My main tool is Microsoft Excel — reports, reconciliations and dashboards are built in it. On tax, I prepare the data and upload e-invoices for the external office — I don't present myself as a tax specialist, and I don't claim systems I haven't actually worked on.">My main tool is Microsoft Excel — reports, reconciliations and dashboards are built in it. On tax, I prepare the data and upload e-invoices for the external office — I don't present myself as a tax specialist, and I don't claim systems I haven't actually worked on.</span></p>
 </div></section>
 
 <!-- PROCESS -->
@@ -2027,9 +2041,9 @@ html:has(body.lock){overflow:hidden}
   <h2 data-ar="أربع خطوات، بلا مفاجآت" data-en="Four steps, no surprises">Four steps, no surprises</h2>
   <div class="steps">
     <div class="step rv"><b class="num">1</b><h3 data-ar="نفهم المطلوب" data-en="Understand">Understand</h3><p data-ar="نتفق على النطاق والملفات والموعد قبل أي بدء." data-en="We agree on scope, files and deadline before anything starts.">We agree on scope, files and deadline before anything starts.</p></div>
-    <div class="step rv"><b class="num">2</b><h3 data-ar="نفحص البيانات" data-en="Check">Check</h3><p data-ar="أراجع البيانات وأبلّغك بأي نقص أو مشكلة مبكرًا." data-en="I review the data and flag any gaps or problems early.">I review the data and flag any gaps or problems early.</p></div>
-    <div class="step rv"><b class="num">3</b><h3 data-ar="نطابق ونفسّر" data-en="Reconcile">Reconcile</h3><p data-ar="الأرقام تُطابَق، وكل فرق له تفسير مكتوب لا رقم صامت." data-en="Numbers are matched, and every difference gets a written explanation.">Numbers are matched, and every difference gets a written explanation.</p></div>
-    <div class="step rv"><b class="num">4</b><h3 data-ar="نسلّم بوضوح" data-en="Deliver">Deliver</h3><p data-ar="ملف أو تقرير نظيف مع ملخص قصير وطريقة استخدام." data-en="A clean file or report with a short summary and how to use it.">A clean file or report with a short summary and how to use it.</p></div>
+    <div class="step rv"><b class="num">2</b><h3 data-ar="نفحص البيانات" data-en="Check">Check</h3><p data-ar="أراجع البيانات وأبلغك بأي نقص أو مشكلة مبكرا." data-en="I review the data and flag any gaps or problems early.">I review the data and flag any gaps or problems early.</p></div>
+    <div class="step rv"><b class="num">3</b><h3 data-ar="نطابق ونفسر" data-en="Reconcile">Reconcile</h3><p data-ar="الأرقام تطابق، وكل فرق له تفسير مكتوب لا رقم صامت." data-en="Numbers are matched, and every difference gets a written explanation.">Numbers are matched, and every difference gets a written explanation.</p></div>
+    <div class="step rv"><b class="num">4</b><h3 data-ar="نسلم بوضوح" data-en="Deliver">Deliver</h3><p data-ar="ملف أو تقرير نظيف مع ملخص قصير وطريقة استخدام." data-en="A clean file or report with a short summary and how to use it.">A clean file or report with a short summary and how to use it.</p></div>
   </div>
 </div></section>
 
@@ -2037,7 +2051,7 @@ html:has(body.lock){overflow:hidden}
 <section id="platforms"><div class="w">
   <div class="kick" data-ar="منصاتي" data-en="My platforms">My platforms</div>
   <h2 data-ar="هتلاقيني على أهم المنصات" data-en="Find me on the main platforms">Find me on the main platforms</h2>
-  <p class="lead" data-ar="بروفايلاتي جاهزة على أهم عشر منصات توظيف وعمل حر — تابعني، أو وظّفني واطلب خدمتي من أي منصة تريحك، وهتلاقي نفس الشغل ونفس الجودة." data-en="My profiles are ready on the ten main job and freelance platforms — follow me, or hire me and request a service on whichever platform suits you; same work, same quality everywhere.">My profiles are ready on the ten main job and freelance platforms — follow me, or hire me and request a service on whichever platform suits you; same work, same quality everywhere.</p>
+  <p class="lead" data-ar="بروفايلاتي جاهزة على أهم عشر منصات توظيف وعمل حر — تابعني، أو وظفني واطلب خدمتي من أي منصة تريحك، وهتلاقي نفس الشغل ونفس الجودة." data-en="My profiles are ready on the ten main job and freelance platforms — follow me, or hire me and request a service on whichever platform suits you; same work, same quality everywhere.">My profiles are ready on the ten main job and freelance platforms — follow me, or hire me and request a service on whichever platform suits you; same work, same quality everywhere.</p>
   <div class="plats">
     <a class="plat rv" href="https://www.linkedin.com/in/ahmedezzat72/" target="_blank" rel="noopener">
       <span class="plogo" style="background:#0a66c2" aria-hidden="true">in</span>
@@ -2095,16 +2109,16 @@ html:has(body.lock){overflow:hidden}
 <!-- FAQ -->
 <section id="faq"><div class="w">
   <div class="kick" data-ar="أسئلة شائعة" data-en="FAQ">FAQ</div>
-  <h2 data-ar="قبل ما تكلّمني" data-en="Before you message me">Before you message me</h2>
+  <h2 data-ar="قبل ما تكلمني" data-en="Before you message me">Before you message me</h2>
   <div class="faq">
     <details class="rv"><summary data-ar="محتاج إيه مني عشان نبدأ؟" data-en="What do you need from me to start?">What do you need from me to start?</summary>
-      <p data-ar="ملفاتك الحالية كما هي — مبيعات، تحصيلات، مصروفات، كشف بنك — حتى لو مش منظمة. أراجعها أولًا وأقولك إيه الناقص وإيه اللي يتعمل، قبل أي التزام." data-en="Your current files as they are — sales, collections, expenses, bank statement — even if they are messy. I review them first and tell you what is missing and what can be done, before any commitment.">Your current files as they are — sales, collections, expenses, bank statement — even if they are messy. I review them first and tell you what is missing and what can be done, before any commitment.</p></details>
+      <p data-ar="ملفاتك الحالية كما هي — مبيعات، تحصيلات، مصروفات، كشف بنك — حتى لو مش منظمة. أراجعها أولا وأقولك إيه الناقص وإيه اللي يتعمل، قبل أي التزام." data-en="Your current files as they are — sales, collections, expenses, bank statement — even if they are messy. I review them first and tell you what is missing and what can be done, before any commitment.">Your current files as they are — sales, collections, expenses, bank statement — even if they are messy. I review them first and tell you what is missing and what can be done, before any commitment.</p></details>
     <details class="rv"><summary data-ar="التكلفة بتتحسب إزاي؟" data-en="How is the cost calculated?">How is the cost calculated?</summary>
       <p data-ar="حسب النطاق: عدد الفروع، وحجم البيانات، وهل المطلوب تقرير مرة واحدة ولا نظام شهري متكرر. ابعت لي المطلوب على واتساب وأرد عليك بعرض واضح قبل البدء — من غير مفاجآت بعدين." data-en="By scope: number of branches, data volume, and whether you need a one-off report or a recurring monthly system. Send me the request on WhatsApp and I will reply with a clear quote before starting — no surprises later.">By scope: number of branches, data volume, and whether you need a one-off report or a recurring monthly system. Send me the request on WhatsApp and I will reply with a clear quote before starting — no surprises later.</p></details>
     <details class="rv"><summary data-ar="بياناتي هتفضل سرية؟" data-en="Will my data stay confidential?">Will my data stay confidential?</summary>
-      <p data-ar="أيوه. بياناتك لا تُنشر ولا تُستخدم في أي نموذج — ولا أعرض بيانات أي جهة عمل في أي نموذج." data-en="Yes. Your data is never published or used in any sample — and I never display any employer's data in any sample.">Yes. Your data is never published or used in any sample — and I never display any employer's data in any sample.</p></details>
-    <details class="rv"><summary data-ar="الشغل عن بُعد ولا لازم القاهرة؟" data-en="Remote, or Cairo only?">Remote, or Cairo only?</summary>
-      <p data-ar="الاتنين متاحين: أنا في القاهرة، والشغل نفسه يتعمل عن بُعد بالكامل — تواصل واتساب أو إيميل، وتسليم ملفات Excel جاهزة للاستخدام." data-en="Both work: I am in Cairo, and the work itself is fully remote — WhatsApp or email, with ready-to-use Excel files delivered.">Both work: I am in Cairo, and the work itself is fully remote — WhatsApp or email, with ready-to-use Excel files delivered.</p></details>
+      <p data-ar="أيوه. بياناتك لا تنشر ولا تستخدم في أي نموذج — ولا أعرض بيانات أي جهة عمل في أي نموذج." data-en="Yes. Your data is never published or used in any sample — and I never display any employer's data in any sample.">Yes. Your data is never published or used in any sample — and I never display any employer's data in any sample.</p></details>
+    <details class="rv"><summary data-ar="الشغل عن بعد ولا لازم القاهرة؟" data-en="Remote, or Cairo only?">Remote, or Cairo only?</summary>
+      <p data-ar="الاتنين متاحين: شغل في القاهرة أو عن بعد بالكامل — تواصل واتساب أو إيميل، وتسليم ملفات Excel جاهزة للاستخدام." data-en="Both work: Cairo-based work or fully remote work — WhatsApp or email, with ready-to-use Excel files delivered.">Both work: Cairo-based work or fully remote work — WhatsApp or email, with ready-to-use Excel files delivered.</p></details>
     <details class="rv"><summary data-ar="التسليم عربي ولا إنجليزي؟ وبياخد وقت قد إيه؟" data-en="Arabic or English delivery? How long does it take?">Arabic or English delivery? How long does it take?</summary>
       <p data-ar="أسماء الشيتات والتقارير بالعربي أو الإنجليزي حسب طلبك، مع شرح مكتوب لطريقة الإدخال. المدة حسب النطاق، ونتفق على موعد محدد قبل البدء ونلتزم بيه." data-en="Sheet and report labels in Arabic or English as you prefer, with a written guide for data entry. Timing depends on scope; we agree a fixed deadline before starting and stick to it.">Sheet and report labels in Arabic or English as you prefer, with a written guide for data entry. Timing depends on scope; we agree a fixed deadline before starting and stick to it.</p></details>
   </div>
@@ -2114,7 +2128,7 @@ html:has(body.lock){overflow:hidden}
 <section id="contact"><div class="w">
   <div class="cta rv">
     <h2 data-ar="عندك أرقام محتاجة تتطابق؟" data-en="Have numbers that need to match?">Have numbers that need to match?</h2>
-    <p data-ar="ابعت لي ما تحتاجه — تقرير، مطابقة، أو نظام Excel — وسأرد عليك بالنطاق والموعد قبل أن نبدأ. القاهرة أو عن بُعد." data-en="Send me what you need — a report, a reconciliation, or an Excel system — and I'll reply with scope and deadline before we start. Cairo or remote.">Send me what you need — a report, a reconciliation, or an Excel system — and I'll reply with scope and deadline before we start. Cairo or remote.</p>
+    <p data-ar="ابعت لي ما تحتاجه — تقرير، مطابقة، أو نظام Excel — وسأرد عليك بالنطاق والموعد قبل أن نبدأ. القاهرة أو عن بعد." data-en="Send me what you need — a report, a reconciliation, or an Excel system — and I'll reply with scope and deadline before we start. Cairo or remote.">Send me what you need — a report, a reconciliation, or an Excel system — and I'll reply with scope and deadline before we start. Cairo or remote.</p>
     <p class="cairo-clock"><span class="cc-dot" aria-hidden="true"></span><span data-ar="القاهرة دلوقتي" data-en="Cairo right now">Cairo right now</span> <b id="cairoTime" dir="ltr">--:--</b></p>
     <div class="acts">
       <a class="btn clay" href="https://wa.me/201098176651?text=Hello%20Ahmed%2C%20I%20saw%20your%20portfolio%20and%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" data-ar="ابدأ على واتساب" data-en="Start on WhatsApp">Start on WhatsApp</a>
@@ -2127,7 +2141,7 @@ html:has(body.lock){overflow:hidden}
 </div></section>
 <div id="zoom" hidden role="dialog" aria-modal="true" aria-label="Laptop screen, full view">
       <div class="zoomcard">
-        <div class="zoomhead"><b data-ar="جوّه اللابتوب — شغلي كامل" data-en="Inside the laptop — my work in full">Inside the laptop — my work in full</b>
+        <div class="zoomhead"><b data-ar="جوه اللابتوب — شغلي كامل" data-en="Inside the laptop — my work in full">Inside the laptop — my work in full</b>
         <button type="button" id="zoomClose" data-ar="اخرج من الشاشة ✕" data-en="Exit screen ✕">Exit screen ✕</button></div>
         <div id="zoomBody"></div>
       </div>
@@ -2136,7 +2150,7 @@ html:has(body.lock){overflow:hidden}
 
 <footer><div class="w foot-in">
   <span data-ar="© 2026 أحمد عزت أحمد — القاهرة، مصر" data-en="© 2026 Ahmed Ezzat Ahmed — Cairo, Egypt">© 2026 Ahmed Ezzat Ahmed — Cairo, Egypt</span>
-  <span data-ar="منتجات وأنظمة بنيتها بنفسي — الأرقام المعروضة توضيحية" data-en="Products and systems I built myself — figures shown are illustrative">Products and systems I built myself — figures shown are illustrative</span>
+  <span data-ar="أنظمة بنيتها بنفسي — الأرقام المعروضة توضيحية (SAMPLE)" data-en="Systems I built myself — figures shown are illustrative (SAMPLE)">Systems I built myself — figures shown are illustrative (SAMPLE)</span>
 </div></footer>
 
 <a id="fab" href="https://wa.me/201098176651?text=Hello%20Ahmed%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener" aria-label="WhatsApp">
@@ -2195,7 +2209,7 @@ html:has(body.lock){overflow:hidden}
     ar: [
       {t:"من أنا", h:"<p>محاسب تقارير مالية ومطابقة إيرادات، قرابة 3 سنوات منذ يناير 2024.</p><p>أبني ملفات محاسبية في Excel من الصفر، بمعادلات وملخصات تلقائية وفحوصات مطابقة.</p>"},
       {t:"ماذا أفعل", h:"<ul><li>قائمة دخل شهرية لكل فرع</li><li>مطابقة مبيعات وتحصيلات وبنك وخزينة</li><li>أعمار ديون عملاء ومتابعة تحصيل</li><li>أنظمة ولوحات متابعة في Excel</li></ul>"},
-      {t:"كيف أشتغل", h:"<ul><li>نتفق على النطاق والملفات والموعد</li><li>أفحص البيانات وأبلّغ بالنقص مبكرًا</li><li>أطابق الأرقام وأفسّر كل فرق</li><li>أسلّم تقريرًا نظيفًا مع ملخص قصير</li></ul>"},
+      {t:"كيف أشتغل", h:"<ul><li>نتفق على النطاق والملفات والموعد</li><li>أفحص البيانات وأبلغ بالنقص مبكرا</li><li>أطابق الأرقام وأفسر كل فرق</li><li>أسلم تقريرا نظيفا مع ملخص قصير</li></ul>"},
       {t:"أدواتي", h:"<ul><li>Microsoft Excel (365) — تقارير ومطابقة ولوحات متابعة</li><li>بوابة الفواتير الإلكترونية ETA — إعداد ورفع بيانات</li><li>Microsoft Word</li></ul>"}
     ],
     en: [
@@ -2221,10 +2235,10 @@ html:has(body.lock){overflow:hidden}
       ],
       tot:["Net profit","146,750","20.9%","146,000","750"],
       bars:[["Cost of sales","271k",100,""],["Salaries","191k",70,""],["Rent & utilities","67k",25,"clay"],["Marketing","19k",8,"clay"],["Maintenance","7k",4,"clay"]],
-      checks:[["Sales agree to collections rec.","Matched"],["% of sales recalculated","✓"],["Budget variance explained","✓"]],
+      checks:[["Sales agree with collections","Matched"],["% of sales recalculated","✓"],["Budget variance explained","✓"]],
       notes:{en:["One P&L per branch, month and year-to-date.","Every line shown as % of sales.","Variances explained in writing, not left silent."],
-             ar:["قائمة دخل لكل فرع، للشهر والسنة حتى تاريخه.","كل بند كنسبة من المبيعات.","الفروق مفسَّرة كتابةً، لا تُترك صامتة."]} },
-    { id:"rec", cat:"reports", file:"Sales_Collections_Rec.xlsx", tab:"Daily Rec.",
+             ar:["قائمة دخل لكل فرع، للشهر والسنة حتى تاريخه.","كل بند كنسبة من المبيعات.","الفروق مفسرة كتابة، لا تترك صامتة."]} },
+    { id:"rec", cat:"reports", file:"Sales_Collections_Rec.xlsx", tab:"Daily Reconciliation",
       title:{en:"Daily Sales & Collections Reconciliation", ar:"مطابقة مبيعات وتحصيلات يومية"},
       fx:'=IF(D2=0,"Matched","Check")', cell:"D5", check:"4 variance days flagged for follow-up",
       kpis:[["Month sales","701,000","EGP",""],["Collected","700,100","EGP",""],["Variance","(900)","4 days to check","clay"],["Matched days","26 / 30","days",""]],
@@ -2242,7 +2256,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Food","362k",100,""],["Beverage","218k",60,""],["Delivery","120k",33,"clay"]],
       checks:[["Cash + cards + gateways = collected","Matched"],["Variance days listed for cashier follow-up","4 days"],["Month sales agree to P&L","✓"]],
       notes:{en:["Each day's sales matched to cash, cards and gateways.","Difference days flagged the same day.","Cash differences followed until compensated and closed."],
-             ar:["مبيعات كل يوم تُطابَق مع النقدي والبطاقات والبوابات.","أيام الفرق تُعلَّم في نفس اليوم.","فروق الكاشير تُتابَع حتى تُعوَّض وتُغلق."]} },
+             ar:["مبيعات كل يوم تطابق مع النقدي والبطاقات والبوابات.","أيام الفرق تعلم في نفس اليوم.","فروق الكاشير تتابع حتى تعوض وتغلق."]} },
     { id:"cf", cat:"treasury", file:"CashFlow_Treasury_Bank.xlsx", tab:"Cash Flow",
       title:{en:"Cash Flow, Treasury & Bank", ar:"تدفق نقدي وخزينة وبنك"},
       fx:"=SUM(B2:B6)", cell:"B7", check:"Closing cash agrees to treasury",
@@ -2259,7 +2273,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Collections","700k",100,""],["Expenses paid","-596k",85,"clay"],["Owner withdrawals","-100k",15,"clay"],["Equipment","-40k",7,"clay"]],
       checks:[["Opening + movement = closing","Matched"],["Closing agrees to treasury count","✓"],["Closing agrees to bank rec.","✓"]],
       notes:{en:["A clear bridge from opening to closing balance.","Treasury receipts and payments tracked daily.","Bank balance reconciled in the same workbook."],
-             ar:["جسر واضح من رصيد أول المدة إلى آخرها.","مقبوضات ومدفوعات الخزينة تُتابَع يوميًا.","رصيد البنك يُطابَق في نفس الملف."]} },
+             ar:["جسر واضح من رصيد أول المدة إلى آخرها.","مقبوضات ومدفوعات الخزينة تتابع يوميا.","رصيد البنك يطابق في نفس الملف."]} },
     { id:"inv", cat:"cost", file:"Inventory_Stock_Variance.xlsx", tab:"Stock Count",
       title:{en:"Inventory & Stock Variance", ar:"مخزون وفروق جرد"},
       fx:"=C2-B2", cell:"D2", check:"3 variance items explained",
@@ -2276,7 +2290,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Coffee beans","18k",100,""],["Cheese","13k",71,""],["Chicken breast","9k",52,""],["Cooking oil","7k",41,"clay"],["Packaging","5k",27,"clay"]],
       checks:[["Count signed with storekeeper","✓"],["Variance value calculated","(550)"],["Reorder alerts reviewed","✓"]],
       notes:{en:["Book quantity against the physical count, item by item.","Every variance valued in EGP, not just counted.","Slow-moving and reorder alerts in the full file."],
-             ar:["الكمية الدفترية قصاد الجرد الفعلي، صنفًا بصنف.","كل فرق مُقيَّم بالجنيه، لا بالعدد فقط.","تنبيهات الراكد وحد الطلب في الملف الكامل."]} },
+             ar:["الكمية الدفترية قصاد الجرد الفعلي، صنفا بصنف.","كل فرق مقيم بالجنيه، لا بالعدد فقط.","تنبيهات الراكد وحد الطلب في الملف الكامل."]} },
     { id:"sys", cat:"systems", file:"Integrated_Accounting_System.xlsx", tab:"Dashboard",
       title:{en:"Integrated Accounting System", ar:"نظام محاسبي متكامل"},
       fx:"=SUM(B2:B6)", cell:"B7", check:"All modules posted, nothing pending",
@@ -2293,7 +2307,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Expenses","96",100,""],["Treasury","74",77,""],["Purchases","48",50,""],["Sales journal","30",31,"clay"],["Advances","22",23,"clay"]],
       checks:[["Journal → ledger → trial balance","Matched"],["Statements update from entries","✓"],["Dashboard agrees to trial balance","✓"]],
       notes:{en:["Enter once: journal flows to ledger and statements.","Linked sheets with automated summaries.","Built-in checks flag an unposted entry instantly."],
-             ar:["إدخال مرة واحدة: القيد يتدفق للأستاذ والقوائم.","شيتات مترابطة وملخصات تلقائية.","فحوصات داخلية تكشف أي قيد غير مُرحَّل فورًا."]} },
+             ar:["إدخال مرة واحدة: القيد يتدفق للأستاذ والقوائم.","شيتات مترابطة وملخصات تلقائية.","فحوصات داخلية تكشف أي قيد غير مرحل فورا."]} },
     { id:"comm", cat:"reports", file:"Delivery_Platform_Commissions.xlsx", tab:"Commissions",
       title:{en:"Delivery Platform Commissions", ar:"عمولات منصات التوصيل"},
       fx:"=B2-C2", cell:"D2", check:"450 settlement difference still open",
@@ -2309,7 +2323,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Gateway sales","120k",100,""],["Delivery A","86k",72,""],["Delivery B","42k",35,""],["Delivery C","19k",15,"clay"]],
       checks:[["Commission % verified per platform","✓"],["Net due vs amount settled","450 open"],["Gateway fees agreed to bank","Matched"]],
       notes:{en:["Platform sales against commission and amount due.","Settled amount checked against the bank transfer.","Any short settlement stays open until explained."],
-             ar:["مبيعات المنصة قصاد العمولة والمستحق.","المحوَّل فعليًا يُراجَع مع تحويل البنك.","أي نقص في التسوية يفضل مفتوحًا حتى يُفسَّر."]} },
+             ar:["مبيعات المنصة قصاد العمولة والمستحق.","المحول فعليا يراجع مع تحويل البنك.","أي نقص في التسوية يفضل مفتوحا حتى يفسر."]} },
     { id:"prime", cat:"cost", file:"Prime_Cost_Weekly.xlsx", tab:"Prime Cost",
       title:{en:"Weekly Prime Cost", ar:"التكلفة الأساسية الأسبوعية"},
       fx:"=(B6+C6)/701000", cell:"D6", check:"Prime cost tracked weekly",
@@ -2325,7 +2339,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Week 1 prime","64.1%",92,""],["Week 2 prime","65.9%",95,""],["Week 3 prime","67.4%",100,"clay"],["Week 4 prime","65.8%",94,""]],
       checks:[["Food + labour = prime cost","Matched"],["Weeks over target flagged","Week 3"],["Month prime agrees to P&L","✓"]],
       notes:{en:["Food cost + labour as % of sales, week by week.","Drift is caught in the week it happens.","Target line keeps every week honest."],
-             ar:["تكلفة الطعام + الأجور كنسبة من المبيعات أسبوعًا بأسبوع.","الانحراف يُلحَق في أسبوعه.","خط الهدف يخلي كل أسبوع واضح."]} },
+             ar:["تكلفة الطعام + الأجور كنسبة من المبيعات أسبوعا بأسبوع.","الانحراف يلحق في أسبوعه.","خط الهدف يخلي كل أسبوع واضح."]} },
     { id:"dish", cat:"cost", file:"Dish_Cost_Calculator.xlsx", tab:"Recipe Cost",
       title:{en:"Dish Cost Calculator", ar:"حاسبة تكلفة طبق"},
       fx:"=SUM(D2:D6)*1.03", cell:"D8", check:"Dish cost = 37.0% of menu price",
@@ -2342,7 +2356,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Chicken","57.6",100,""],["Cheese","12.0",21,""],["Rice","6.8",12,""],["Sauce","5.4",9,"clay"],["Packaging","4.5",8,"clay"]],
       checks:[["Recipe quantities × unit prices","Matched"],["Waste allowance added","3%"],["Margin at menu price","151.16"]],
       notes:{en:["Ingredients, quantities and prices rolled into dish cost.","Waste allowance included before the margin.","Change a price and every dish updates."],
-             ar:["مكونات وكميات وأسعار تصل إلى تكلفة الطبق.","نسبة هالك محسوبة قبل الهامش.","غيّر سعرًا واحدًا وكل الأطباق تتحدث."]} },
+             ar:["مكونات وكميات وأسعار تصل إلى تكلفة الطبق.","نسبة هالك محسوبة قبل الهامش.","غير سعرا واحدا وكل الأطباق تتحدث."]} },
     { id:"tb", cat:"systems", file:"Trial_Balance.xlsx", tab:"Trial Balance",
       title:{en:"Trial Balance", ar:"ميزان مراجعة"},
       fx:"=SUM(B2:B10)-SUM(C2:C10)", cell:"B11", check:"Debit = credit, difference zero",
@@ -2367,7 +2381,7 @@ html:has(body.lock){overflow:hidden}
     { id:"ar", cat:"treasury", file:"AR_Aging_Customers.xlsx", tab:"AR Aging",
       title:{en:"Receivables Aging (AR)", ar:"أعمار ديون العملاء"},
       fx:'=SUMIF(D2:D6,">0",D2:D6)', cell:"D7", check:"2,200 over 60 days to chase",
-      kpis:[["Total receivables","45,000","EGP",""],["Current","32,500","72%",""],["31–60 days","10,300","23%",""],["Over 60 days","2,200","chase now","clay"]],
+      kpis:[["Total receivables","45,000","EGP",""],["Current","32,500","72%",""],["31–60 days","10,300","23%",""],["Over 60 days","2,200","follow up now","clay"]],
       head:["Customer","Current","31–60 days","Over 60","Total"],
       rows:[
         ["Customer A","9,000","0","0","9,000"],
@@ -2380,7 +2394,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Current","32.5k",100,""],["31–60 days","10.3k",32,""],["Over 60","2.2k",7,"clay"]],
       checks:[["Aging buckets = total receivables","Matched"],["Overdue customers listed","Customer C"],["Collection terms applied","14–45 days"]],
       notes:{en:["Who owes what, and for how long.","Overdue balances flagged for collection calls.","Terms tracked per customer: 14 to 45 days."],
-             ar:["مين عليه كام، ومن إمتى.","الأرصدة المتأخرة معلَّمة لمكالمات التحصيل.","شروط كل عميل متابَعة: من 14 إلى 45 يومًا."]} },
+             ar:["مين عليه كام، ومن إمتى.","الأرصدة المتأخرة معلمة لمكالمات التحصيل.","شروط كل عميل متابعة: من 14 إلى 45 يوما."]} },
     { id:"dash", cat:"reports", file:"Branch_Dashboard.xlsx", tab:"Dashboard",
       title:{en:"Branch & Company Dashboard", ar:"لوحة متابعة الفروع والشركة"},
       fx:"=SUM(B2:B4)", cell:"B5", check:"Branch sales agree to P&L",
@@ -2394,9 +2408,9 @@ html:has(body.lock){overflow:hidden}
       tot:["All branches","701,000","146,750","20.9%","65.8%"],
       bars:[["Branch A sales","285k",100,""],["Branch B sales","246k",86,""],["Branch C sales","170k",60,"clay"]],
       checks:[["Branch sales = P&L sales","Matched"],["Margins recalculated","✓"],["Weakest branch flagged","Branch C"]],
-      notes:{en:["Three branches side by side, one view.","Margin and prime cost per branch.","The weak branch is visible at a glance."],
-             ar:["ثلاثة فروع جنب بعض في نظرة واحدة.","الهامش والتكلفة الأساسية لكل فرع.","الفرع الأضعف باين من أول نظرة."]} },
-    { id:"bank", cat:"treasury", file:"Bank_Reconciliation.xlsx", tab:"Bank Rec.",
+      notes:{en:["Three branches side by side, one view.","Margin and prime cost per branch.","The lowest-performing branch is clear at a glance."],
+             ar:["ثلاثة فروع جنب بعض في نظرة واحدة.","الهامش والتكلفة الأساسية لكل فرع.","الفرع الأقل أداء باين من أول نظرة."]} },
+    { id:"bank", cat:"treasury", file:"Bank_Reconciliation.xlsx", tab:"Bank Reconciliation",
       title:{en:"Bank Reconciliation", ar:"مطابقة بنك"},
       fx:"=B2-B3+B4", cell:"B5", check:"Adjusted bank = book balance",
       kpis:[["Bank statement","52,410","EGP",""],["Book balance","49,263","EGP",""],["Open items","(3,147)","explained","clay"],["Difference","0","reconciled ✓",""]],
@@ -2411,7 +2425,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Bank statement","52k",100,""],["Book balance","49k",94,""],["Outstanding","-4k",9,"clay"]],
       checks:[["Adjusted bank = books","Matched"],["Open items dated & explained","2 items"],["Fees agreed to statement","✓"]],
       notes:{en:["Bank statement matched to the books.","Every open item named and dated.","Difference reads zero when reconciled."],
-             ar:["كشف البنك مُطابَق مع الدفاتر.","كل بند معلّق مسمّى ومؤرّخ.","الفرق يقرأ صفر لما تتطابق."]} },
+             ar:["كشف البنك مطابق مع الدفاتر.","كل بند معلق مسمى ومؤرخ.","الفرق يقرأ صفر لما تتطابق."]} },
     { id:"ap", cat:"treasury", file:"Supplier_Payables_Aging.xlsx", tab:"AP Aging",
       title:{en:"Supplier Payables Aging", ar:"أعمار مستحقات الموردين"},
       fx:'=SUMIF(D2:D6,">0",D2:D6)', cell:"D7", check:"Due this week scheduled in treasury",
@@ -2428,7 +2442,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Current","66.2k",100,""],["31–60 days","52.7k",80,""],["Over 60","9.5k",15,"clay"]],
       checks:[["Aging buckets = total payables","Matched"],["Due dates agreed to supplier statements","✓"],["This week's payments in cash flow","✓"]],
       notes:{en:["What each supplier is owed, and since when.","Due dates drive the weekly treasury plan.","Old balances flagged before they become disputes."],
-             ar:["مستحق كل مورد، ومن إمتى.","مواعيد السداد تقود خطة الخزينة الأسبوعية.","الأرصدة القديمة تُعلَّم قبل أن تتحول لخلاف."]} },
+             ar:["مستحق كل مورد، ومن إمتى.","مواعيد السداد تقود خطة الخزينة الأسبوعية.","الأرصدة القديمة تعلم قبل أن تتحول لخلاف."]} },
     { id:"landed", cat:"cost", file:"Import_Landed_Cost.xlsx", tab:"Landed Cost",
       title:{en:"Import Shipment Landed Cost", ar:"تكلفة الشحنة المستوردة"},
       fx:"=SUM(B2:B6)/B8", cell:"B9", check:"Landed cost allocated to every item",
@@ -2445,7 +2459,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Goods","486k",100,""],["Customs","58k",13,"clay"],["Freight","43k",10,""],["Fees & clearance","17k",5,"clay"]],
       checks:[["Form 4 & bill of lading matched","✓"],["Charges allocated by value","Matched"],["Unit cost to inventory","201.45"]],
       notes:{en:["Every charge on the shipment, in one place.","Allocated to items down to unit cost.","Documents matched: invoice, Form 4, bill of lading."],
-             ar:["كل مصروفات الشحنة في مكان واحد.","موزعة على الأصناف حتى تكلفة الوحدة.","المستندات مُطابَقة: فاتورة ونموذج 4 وبوليصة شحن."]} },
+             ar:["كل مصروفات الشحنة في مكان واحد.","موزعة على الأصناف حتى تكلفة الوحدة.","المستندات مطابقة: فاتورة ونموذج 4 وبوليصة شحن."]} },
     { id:"payroll", cat:"systems", file:"Payroll_Advances.xlsx", tab:"Payroll",
       title:{en:"Payroll & Advances Control", ar:"الرواتب والسلف"},
       fx:"=B2-C2-D2", cell:"E2", check:"Advances deducted, net pay agreed",
@@ -2462,7 +2476,7 @@ html:has(body.lock){overflow:hidden}
       bars:[["Gross","191k",100,""],["Net pay","160k",84,""],["Advances","25k",14,"clay"]],
       checks:[["Advances agreed to treasury payments","Matched"],["Cross-branch advances combined","✓"],["Net pay = gross − advances − deductions","✓"]],
       notes:{en:["Advances tracked per employee, across branches.","Deducted in payroll as fixed agreed values.","Net pay reconciled before transfer."],
-             ar:["السلف متابَعة لكل موظف، عبر الفروع.","تُخصم في الرواتب بقيم ثابتة متفق عليها.","صافي الراتب مُطابَق قبل التحويل."]} },
+             ar:["السلف متابعة لكل موظف، عبر الفروع.","تخصم في الرواتب بقيم ثابتة متفق عليها.","صافي الراتب مطابق قبل التحويل."]} },
     { id:"eta", cat:"systems", file:"ETA_Tax_MonthEnd.xlsx", tab:"ETA & Closing",
       title:{en:"ETA E-Invoicing & Month-End Checklist", ar:"الفواتير الإلكترونية وقائمة إقفال الشهر"},
       fx:'=COUNTIF(C2:C7,"Done")&" / "&COUNTA(C2:C7)', cell:"C8", check:"Month-end steps tracked to done",
@@ -2478,9 +2492,9 @@ html:has(body.lock){overflow:hidden}
       ],
       tot:["Month-end progress","—","5 / 6 done"],
       bars:[["E-invoices","412",100,""],["Steps done","5/6",83,""],["Open items","1",17,"clay"]],
-      checks:[["ETA uploads = sales journal","Matched"],["VAT prepared, filing by external office","✓"],["Open step named with owner","✓"]],
+      checks:[["ETA uploads match the sales journal","Matched"],["VAT prepared, filing by external office","✓"],["Open step named with owner","✓"]],
       notes:{en:["E-invoice data prepared and uploaded by item.","VAT data ready for the external office to file.","Every month-end step has an owner and a status."],
-             ar:["بيانات الفواتير الإلكترونية مُعدّة ومرفوعة بالصنف.","بيانات ضريبة القيمة المضافة جاهزة للمكتب الخارجي.","كل خطوة إقفال لها مسؤول وحالة واضحة."]} }
+             ar:["بيانات الفواتير الإلكترونية معدة ومرفوعة بالصنف.","بيانات ضريبة القيمة المضافة جاهزة للمكتب الخارجي.","كل خطوة إقفال لها مسؤول وحالة واضحة."]} }
 
   ];
 
@@ -2490,13 +2504,13 @@ html:has(body.lock){overflow:hidden}
   function mizanTile(){
     var ar=lang==="ar";
     return '<a class="mizan-app" role="listitem" href="https://ahmedezzat72.github.io/mizan-erp/" target="_blank" rel="noopener" aria-label="'+
-      (ar?"ميزان ERP — نظام ERP متكامل، افتح البرنامج الحي في تاب جديد":"Mizan ERP — integrated ERP system, open the live app in a new tab")+'">'+
+      (ar?"ميزان ERP — نظام ERP متكامل، افتح البرنامج في تاب جديد":"Mizan ERP — integrated ERP system, open the app in a new tab")+'">'+
       '<span class="mizan-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 6l-6 0M12 6l6 0"/><path d="M6 6l-2.6 5.2a3.4 3.4 0 0 0 5.2 0L6 6zM18 6l-2.6 5.2a3.4 3.4 0 0 0 5.2 0L18 6z"/><path d="M12 9v9M8.5 21h7M12 18v3"/></svg></span>'+
-      '<span class="mizan-txt"><span class="mizan-tag">'+(ar?"تطبيق ويب حي":"LIVE WEB APP")+'</span>'+
+      '<span class="mizan-txt"><span class="mizan-tag">'+(ar?"تطبيق ويب":"WEB APP")+'</span>'+
       '<b>'+(ar?"ميزان ERP | Mizan ERP":"Mizan ERP | ميزان ERP")+'</b>'+
-      '<small>'+(ar?"نظام ERP متكامل — محاسبة ومبيعات ومشتريات ومخزون وخزينة ورواتب وتقارير وفروع، كل حركة بتترحل لحظيًا.":
+      '<small>'+(ar?"نظام ERP متكامل — محاسبة ومبيعات ومشتريات ومخزون وخزينة ورواتب وتقارير وفروع، كل حركة تترحل فورا.":
         "Integrated ERP system — accounting, sales, purchases, inventory, treasury, payroll, reports and branches, posting instantly.")+'</small></span>'+
-      '<span class="mizan-go">'+(ar?"افتح البرنامج ↗":"Open live app ↗")+'</span></a>';
+      '<span class="mizan-go">'+(ar?"افتح البرنامج ↗":"Open app ↗")+'</span></a>';
   }
   function renderFiles(filter){
     currentFilter=filter;
