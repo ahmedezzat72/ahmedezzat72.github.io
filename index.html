@@ -1777,6 +1777,53 @@ body{overflow-x:hidden}
   .steam-rise.s1{opacity:.85}
 }
 </style>
+
+<style>
+/* 2027-01-01 desktop photo: Ahmed approved phone hero as-is; on computer
+   the photo fills the empty area beside the text. CSS only, >=768px,
+   phone layout untouched. intro/name-row become display:contents so the
+   photo can take its own grid column; scene spans full width below. */
+@media(min-width:768px){
+  .hero{grid-template-columns:minmax(0,1fr) clamp(280px,36vw,460px);
+    column-gap:clamp(28px,4vw,52px);row-gap:0;align-items:start;
+    padding-block:52px 30px}
+  .intro,.name-row{display:contents}
+  .intro>.avail,.intro .name,.intro>.arname,.intro>.iam,.intro>.role,
+  .intro>.who,.intro>.acts,.intro>.scrollhint{grid-column:1;min-width:0}
+  .intro>.avail{grid-row:1;justify-self:start}
+  .intro .name{grid-row:2;margin-top:24px;font-size:clamp(62px,6.2vw,92px)}
+  .intro>.arname{grid-row:3;margin-top:12px}
+  .intro>.iam{grid-row:4}
+  .intro>.role{grid-row:5}
+  .intro>.who{grid-row:6}
+  .intro>.acts{grid-row:7}
+  .intro>.scrollhint{grid-row:8}
+  .hero-pic{grid-column:2;grid-row:1/9;width:100%;height:100%;
+    align-self:stretch;justify-self:stretch}
+  .hero-pic .frame{width:100%;height:100%;flex:1}
+  .hero-pic .frame::before{inset:0;border-radius:26px}
+  .hero-pic .frame img{width:100%;height:100%;aspect-ratio:auto;
+    object-fit:cover;object-position:50% 0%;border-radius:24px}
+  .scene-wrap{grid-column:1/-1;grid-row:9;width:min(100%,1020px);
+    margin:44px auto 0}
+  .acts .btn{flex:none}
+}
+@media(min-width:768px) and (max-width:1023px){
+  .hero{padding-block:42px 26px}
+  .intro .name{font-size:clamp(50px,6vw,64px)}
+}
+/* nav: 9 links + language pill must not squeeze/wrap just above 900 */
+@media(min-width:901px) and (max-width:1150px){
+  .nav nav a{font-size:13px;padding:8px 7px}
+  .nav{gap:8px}
+}
+/* large phone / small tablet portrait: name+photo fill the row, no empty side */
+@media(min-width:481px) and (max-width:767px){
+  .hero-pic{width:clamp(200px,34vw,258px)}
+  .name-row .name{font-size:clamp(46px,8.2vw,60px)}
+  .name-row{gap:22px}
+}
+</style>
 </head>
 <body class="lock">
 <div id="load" role="dialog" aria-label="Ahmed Ezzat — Portfolio">
