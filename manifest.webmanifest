@@ -1,0 +1,26 @@
+{
+  "name": "Ahmed Ezzat Ahmed Portfolio",
+  "short_name": "Ahmed Ezzat",
+  "description": "Accountant in Cairo and remote: financial reporting, restaurant P&L, revenue reconciliation and Excel accounting systems.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#072723",
+  "theme_color": "#072723",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
